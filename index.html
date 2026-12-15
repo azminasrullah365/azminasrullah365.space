@@ -5,26 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101923">
   <meta name="description" content="Azmi Nasrullah — IT Infrastructure & Operations Manager focused on resilient, secure enterprise technology and business-aligned operations.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <title>Azmi Nasrullah | IT Infrastructure & Operations</title>
   <style>
     :root{color-scheme:dark;--bg:#101923;--panel:#172430;--line:#2a3a47;--text:#edf4f7;--muted:#a7b7c1;--accent:#62d6c6;--blue:#8cb8ff}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 78% 2%,#1b3842 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
     a{color:inherit}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:28px 0;color:var(--muted);font-size:.9rem}.brand{font-weight:750;letter-spacing:.04em;color:var(--text)}.nav a{text-decoration:none;margin-left:24px}.nav a:hover,.link:hover{color:var(--accent)}
-    .hero{padding:92px 0 86px;max-width:850px}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:750;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--accent)}.hero p{max-width:700px;color:var(--muted);font-size:1.16rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.btn{display:inline-block;padding:12px 18px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:650}.btn.primary{background:var(--accent);border-color:var(--accent);color:#092020}.btn:hover{transform:translateY(-1px)}
+    .hero{padding:92px 0 100px;max-width:1080px;min-height:590px;position:relative;display:flex;align-items:center}.hero-copy{position:relative;z-index:2;max-width:780px}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:750;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(2.7rem,7vw,5.4rem);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--accent)}.hero p{max-width:700px;color:var(--muted);font-size:1.16rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}.btn{display:inline-block;padding:12px 18px;border:1px solid var(--line);border-radius:8px;text-decoration:none;font-weight:650;transition:transform .2s ease,border-color .2s ease}.btn.primary{background:var(--accent);border-color:var(--accent);color:#092020}.btn:hover{transform:translateY(-2px);border-color:var(--accent)}
+    .hero-art{position:absolute;right:-28px;top:50%;width:min(46vw,490px);aspect-ratio:1;transform:translateY(calc(-50% + var(--parallax, 0px)));opacity:.82;pointer-events:none}.hero-art svg{width:100%;height:100%;overflow:visible}.art-grid{opacity:.22}.orbit{fill:none;stroke:#62d6c6;stroke-width:1.25}.orbit.soft{stroke:#8cb8ff;opacity:.72}.node{fill:#101923;stroke:#62d6c6;stroke-width:2}.node.blue{stroke:#8cb8ff}.art-core{fill:url(#core);stroke:#8ce3d8;stroke-width:1.4;filter:drop-shadow(0 0 24px #62d6c64a)}.hero-art .drift{transform-origin:250px 250px;animation:rotate 46s linear infinite}.hero-art .float{animation:float 7s ease-in-out infinite}
     section{padding:60px 0;border-top:1px solid var(--line)}.section-title{font-size:1.65rem;letter-spacing:-.025em;margin:0 0 22px}.intro{max-width:780px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#1a2935,#14212b);border:1px solid var(--line);border-radius:12px;padding:22px}.card h3{font-size:1.02rem;margin:0 0 9px}.card p{color:var(--muted);font-size:.94rem;margin:0}.tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.tag{border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:#c3d1d9;font-size:.82rem}
     .timeline{display:grid;grid-template-columns:180px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}.timeline:last-child{border:0}.date{color:var(--accent);font-size:.9rem;font-weight:700}.timeline h3{margin:0 0 4px;font-size:1.05rem}.timeline p{margin:0;color:var(--muted)}
     .callout{display:flex;justify-content:space-between;align-items:center;gap:24px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px}.callout p{margin:4px 0 0;color:var(--muted)}footer{padding:30px 0 42px;color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:14px}.link{color:var(--blue);text-decoration:none}
-    @media(max-width:700px){.hero{padding:62px 0}.grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:4px}.callout{align-items:flex-start;flex-direction:column}.nav a{margin-left:12px}.wrap{width:min(100% - 32px,1080px)}}
+    @keyframes rotate{to{transform:rotate(360deg)}}@keyframes float{50%{transform:translateY(-8px)}}
+    @media(max-width:800px){.hero-art{right:-85px;width:390px;opacity:.33}.hero-copy{max-width:680px}.hero{min-height:530px}}
+    @media(max-width:700px){.hero{padding:62px 0;min-height:500px}.hero-art{right:-160px;width:340px;opacity:.23}.grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr;gap:4px}.callout{align-items:flex-start;flex-direction:column}.nav a{margin-left:12px}.wrap{width:min(100% - 32px,1080px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.hero-art{transform:translateY(-50%)}}
   </style>
 </head>
 <body>
   <header class="wrap nav"><a class="brand" href="#">AZMI NASRULLAH</a><nav aria-label="Main navigation"><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
   <main>
     <div class="wrap hero">
-      <div class="eyebrow">IT Infrastructure · Operations · Security</div>
-      <h1>Reliable technology.<br><span>Business-ready operations.</span></h1>
-      <p>IT Infrastructure &amp; Operations Manager with 11+ years of hands-on experience leading secure, highly available, multi-platform enterprise environments. I connect sound technical operations with practical business priorities.</p>
-      <div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/azminasrullah/">Connect on LinkedIn</a><a class="btn" href="https://github.com/azminasrullah365">Explore GitHub</a></div>
+      <div class="hero-art" id="hero-art" aria-hidden="true"><svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#7faab1" stroke-width=".7"/></pattern><radialGradient id="core"><stop stop-color="#62D6C6" stop-opacity=".28"/><stop offset="1" stop-color="#62D6C6" stop-opacity=".02"/></radialGradient></defs>
+        <circle class="art-grid" cx="250" cy="250" r="212" fill="url(#grid)"/><circle class="art-core" cx="250" cy="250" r="104"/>
+        <g class="drift"><ellipse class="orbit" cx="250" cy="250" rx="198" ry="77" transform="rotate(-32 250 250)"/><ellipse class="orbit soft" cx="250" cy="250" rx="192" ry="102" transform="rotate(48 250 250)"/><ellipse class="orbit" cx="250" cy="250" rx="156" ry="198" transform="rotate(72 250 250)"/>
+          <circle class="node" cx="65" cy="158" r="7"/><circle class="node blue" cx="410" cy="184" r="6"/><circle class="node" cx="322" cy="445" r="7"/></g>
+        <g class="float"><circle class="node blue" cx="250" cy="146" r="8"/><circle class="node" cx="160" cy="304" r="7"/><circle class="node blue" cx="336" cy="286" r="7"/><circle cx="250" cy="250" r="24" fill="#62D6C6" fill-opacity=".16"/><circle cx="250" cy="250" r="8" fill="#9EF3E8"/></g>
+      </svg></div>
+      <div class="hero-copy">
+        <div class="eyebrow">IT Infrastructure · Operations · Security</div>
+        <h1>Reliable technology.<br><span>Business-ready operations.</span></h1>
+        <p>IT Infrastructure &amp; Operations Manager with 11+ years of hands-on experience leading secure, highly available, multi-platform enterprise environments. I connect sound technical operations with practical business priorities.</p>
+        <div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/azminasrullah/">Connect on LinkedIn</a><a class="btn" href="https://github.com/azminasrullah365">Explore GitHub</a></div>
+      </div>
     </div>
     <section id="expertise"><div class="wrap"><h2 class="section-title">Leadership focus</h2><p class="intro">I partner with executives and cross-functional teams to strengthen service reliability, manage technology risk, and make infrastructure investment work for the organization.</p>
       <div class="grid">
@@ -43,6 +57,9 @@
     <section id="contact"><div class="wrap"><h2 class="section-title">Let’s talk</h2><p class="intro">For leadership opportunities and conversations about infrastructure, operations, and resilient enterprise technology.</p><a class="link" href="https://www.linkedin.com/in/azminasrullah/">LinkedIn ↗</a></div></section>
   </main>
   <footer class="wrap"><span>© <span id="year"></span> Azmi Nasrullah</span><span>IT Infrastructure &amp; Operations</span></footer>
-  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+  <script>
+    document.getElementById("year").textContent=new Date().getFullYear();
+    (()=>{const art=document.getElementById("hero-art"),reduce=window.matchMedia("(prefers-reduced-motion: reduce)");if(!art||reduce.matches)return;let scheduled=false;window.addEventListener("scroll",()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{const offset=Math.min(window.scrollY*.12,70);art.style.setProperty("--parallax",offset+"px");scheduled=false})},{passive:true})})();
+  </script>
 </body>
 </html>
