@@ -209,6 +209,58 @@
       .hero-stage{transform:none}
       .art-note{opacity:1;translate:0 0}
     }
+    .process-section{padding:100px 0 110px;border-block:1px solid var(--line);overflow:clip}
+    .process-heading{display:grid;grid-template-columns:1.1fr .7fr;align-items:end;gap:65px;margin-bottom:48px}
+    .process-heading h2{font-size:clamp(3rem,5.5vw,5.7rem);line-height:.93;letter-spacing:-.065em;margin:0;max-width:720px}
+    .process-heading p{margin:0 0 7px;max-width:430px;color:var(--muted);font-size:1rem}
+    .process-layout{display:grid;grid-template-columns:minmax(270px,.78fr) minmax(0,1.22fr);align-items:start;gap:clamp(38px,6vw,92px)}
+    .process-visual{position:sticky;top:112px;min-height:620px;height:min(690px,calc(100svh - 145px));padding:24px 25px 21px;border:1px solid #303744;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 50% 52%,#202a43 0%,#151a23 42%,#101318 76%);isolation:isolate}
+    .process-visual:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(180deg,black,transparent 88%);z-index:-1}
+    .process-visual-top{display:flex;justify-content:space-between;gap:10px;color:#a8b1c3;font:600 .55rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
+    .process-visual-top span+span{color:var(--green)}
+    .process-orbit{position:absolute;border:1px solid #8396c429;border-radius:50%;left:50%;top:47%;pointer-events:none;transform:translate(-50%,-50%) translateY(var(--process-drift,0px))}
+    .process-orbit-a{width:310px;height:310px}.process-orbit-b{width:430px;height:430px;border-style:dashed;opacity:.65}
+    .process-float{position:absolute;z-index:2;padding:8px 10px;border:1px solid #46536d;border-radius:7px;background:#151a23;color:#c8d4f7;font:600 .52rem var(--mono);letter-spacing:.05em;box-shadow:0 7px 20px #0005;transition:translate .18s ease-out}
+    .process-float-a{top:20%;right:8%;translate:0 calc(var(--process-drift,0px)*-.35);transform:rotate(3deg)}
+    .process-float-b{top:53%;left:4%;translate:0 calc(var(--process-drift,0px)*.45);transform:rotate(-3deg)}
+    .process-float-c{bottom:22%;right:9%;translate:0 calc(var(--process-drift,0px)*-.25);transform:rotate(2deg)}
+    .process-map{position:absolute;left:clamp(25px,5vw,65px);top:17%;bottom:22%;width:calc(100% - clamp(50px,10vw,130px));display:flex;flex-direction:column;justify-content:space-between;padding-left:34px}
+    .process-map-rail,.process-map-fill{position:absolute;left:8px;top:12px;width:1px;height:calc(100% - 24px);background:#45516c}
+    .process-map-fill{height:var(--process-fill,0%);max-height:calc(100% - 24px);background:linear-gradient(180deg,#b8ef79,#8299ff);box-shadow:0 0 12px #91a5ff75;transition:height .6s cubic-bezier(.2,.7,.2,1)}
+    .process-map-node{display:flex;align-items:center;min-height:46px;gap:13px;color:#7f8999;transition:color .28s ease,transform .28s ease;transform:translateY(calc(var(--process-drift,0px)*.18))}
+    .process-map-node i{position:absolute;left:0;width:17px;height:17px;border:1px solid #66718b;border-radius:50%;background:#151a23;box-shadow:0 0 0 5px #151a23;transition:background .25s,border-color .25s,box-shadow .25s}
+    .process-map-node i:after{content:"";position:absolute;inset:5px;border-radius:50%;background:#79849a}
+    .process-map-node small{display:block;margin-bottom:5px;color:#8392bd;font:600 .55rem var(--mono);letter-spacing:.1em}
+    .process-map-node span{font-size:.89rem;font-weight:640;letter-spacing:-.02em}
+    .process-map-node.is-active{color:#f2f4f8;transform:translateY(calc(var(--process-drift,0px)*.18)) translateX(4px)}
+    .process-map-node.is-active i{border-color:var(--green);background:#24321c;box-shadow:0 0 0 5px #151a23,0 0 19px #b8ef7955}
+    .process-map-node.is-active i:after{background:var(--green)}
+    .process-map-node.is-done{color:#bac3d4}
+    .process-map-node.is-done i{border-color:#8297ff;background:#202942}
+    .process-map-node.is-done i:after{background:#9cb0ff}
+    .process-visual-bottom{position:absolute;left:25px;right:25px;bottom:16%;display:flex;align-items:center;gap:8px;color:#768195;font:600 .46rem var(--mono);letter-spacing:.08em}
+    .process-visual-bottom i{height:1px;flex:1;background:#424c60}
+    .process-visual-caption{position:absolute;left:25px;right:25px;bottom:24px;border-top:1px solid #333c4e;padding-top:14px}
+    .process-visual-caption span{display:block;color:#8290ab;font:600 .5rem var(--mono);letter-spacing:.12em;margin-bottom:7px}
+    .process-visual-caption strong{font-size:.94rem;line-height:1.35;letter-spacing:-.025em}
+    .process-track{display:grid;gap:20px}
+    .process-step{position:relative;padding:26px 27px 27px;border:1px solid #303744;border-radius:17px;background:linear-gradient(145deg,#151920,#101216);scroll-margin-top:110px}
+    .process-step-head{display:flex;align-items:center;gap:12px;padding-bottom:15px;border-bottom:1px solid #2d323c}
+    .process-step-index{color:var(--blue);font:600 .63rem var(--mono);letter-spacing:.1em}
+    .process-step-label{color:#98a2b4;font:600 .56rem var(--mono);letter-spacing:.1em}
+    .process-step-marker{margin-left:auto;width:9px;height:9px;border:1px solid var(--blue);border-radius:50%;box-shadow:0 0 12px #8da7ff60}
+    .process-step h3{margin:19px 0 7px;font-size:1.35rem;line-height:1.12;letter-spacing:-.045em}
+    .process-step-summary{max-width:580px;margin:0;color:var(--muted);font-size:.83rem}
+    .process-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;margin-top:19px}
+    .process-detail{padding:14px 0;border-top:1px solid #2a303a;min-width:0}
+    .process-term{display:flex;align-items:flex-start;gap:9px}
+    .process-code{flex:0 0 auto;min-width:47px;padding:3px 5px;border:1px solid #3d4962;border-radius:5px;background:#1d2535;color:#adbeff;text-align:center;font:700 .53rem var(--mono);letter-spacing:.025em}
+    .process-term strong{font-size:.76rem;line-height:1.45;letter-spacing:-.015em;color:#e5e9f1}
+    .process-detail p{margin:7px 0 0 56px;color:#959eac;font-size:.7rem;line-height:1.5}
+    .process-note{margin:25px 0 0;color:#828c9d;font-size:.7rem;max-width:730px}
+    @media(max-width:960px){.process-heading{grid-template-columns:1fr .8fr;gap:34px}.process-layout{grid-template-columns:minmax(240px,.74fr) minmax(0,1.26fr);gap:26px}.process-visual{padding:21px;min-height:560px}.process-details{grid-template-columns:1fr}.process-step{padding:23px}.process-detail{padding:12px 0}}
+    @media(max-width:760px){.process-section{padding:75px 0}.process-heading{grid-template-columns:1fr;gap:17px;margin-bottom:28px}.process-heading p{font-size:.92rem}.process-layout{grid-template-columns:1fr;gap:19px}.process-visual{position:relative;top:auto;height:370px;min-height:370px;border-radius:15px}.process-orbit-a{width:240px;height:240px}.process-orbit-b{width:330px;height:330px}.process-map{top:20%;bottom:25%;left:28px;width:calc(100% - 56px)}.process-map-node span{font-size:.81rem}.process-float{font-size:.47rem}.process-float-a{top:17%;right:6%}.process-float-b{top:55%;left:4%}.process-float-c{bottom:23%;right:6%}.process-visual-bottom{bottom:18%;left:20px;right:20px;font-size:.41rem}.process-visual-caption{left:20px;right:20px;bottom:18px}.process-track{gap:12px}.process-step{padding:20px;border-radius:14px}.process-step h3{font-size:1.2rem}.process-details{grid-template-columns:1fr}.process-detail p{margin-left:56px;font-size:.73rem}.process-note{font-size:.68rem;margin-top:20px}}
+    @media(max-width:390px){.process-visual{height:345px;min-height:345px;padding:18px}.process-visual-bottom{gap:5px;font-size:.37rem}.process-map{left:22px;width:calc(100% - 44px)}.process-float{padding:7px 8px}.process-step{padding:17px}.process-term strong{font-size:.73rem}.process-detail p{margin-left:0}}
   </style>
 </head>
 <body>
@@ -266,15 +318,128 @@
       <div><div class="index">01 / My approach</div><h2>The best IT is the kind people can depend on.</h2></div>
       <div class="intro-copy"><p>I work across the full lifecycle—from bringing a user or asset online to keeping the service secure, patched, supported and ready to change.</p><p><strong>My focus is practical ownership.</strong> Clear operations, thoughtful security and sound investment help teams spend less time fighting systems and more time doing their work.</p></div>
     </section>
-    <section class="wrap lifecycle">
-      <div class="lifecycle-head reveal"><div><div class="index">02 / Behind every reliable service</div><h2>Provision. Protect. Improve. Repeat.</h2></div><p>Infrastructure is connected work. Choose a stage to follow the path from the first setup to day-to-day service.</p></div>
-      <div class="flowline reveal">
-        <article class="flowstep"><span class="stepnum">01 / START</span><h3>Provision</h3><p>Users, assets, identity, hypervisors and platforms ready for work.</p></article>
-        <article class="flowstep"><span class="stepnum">02 / SAFEGUARD</span><h3>Protect</h3><p>Endpoint security, patching, access controls and data retention.</p></article>
-        <article class="flowstep"><span class="stepnum">03 / OPERATE</span><h3>Support</h3><p>Service management, network availability and clear ownership.</p></article>
-        <article class="flowstep"><span class="stepnum">04 / EVOLVE</span><h3>Improve</h3><p>Considered change, resilient platforms and business-aligned investment.</p></article>
+    <section class="process-section" id="processes">
+      <div class="wrap">
+        <div class="process-heading reveal">
+          <div><div class="index">02 / The operating model</div><h2>From request to restored service.</h2></div>
+          <p>A practical operating map for scoping work, supporting people, managing change and protecting service continuity.</p>
+        </div>
+        <div class="process-layout">
+          <aside class="process-visual reveal" aria-label="Four-stage IT operations process map">
+            <div class="process-orbit process-orbit-a" aria-hidden="true"></div><div class="process-orbit process-orbit-b" aria-hidden="true"></div>
+            <div class="process-visual-top"><span>OPERATIONS / CONTROL FLOW</span><span>04 STAGES</span></div>
+            <div class="process-float process-float-a" aria-hidden="true">SCOPE / RISK</div>
+            <div class="process-float process-float-b" aria-hidden="true">PILOT / VALIDATE</div>
+            <div class="process-float process-float-c" aria-hidden="true">RESTORE / LEARN</div>
+            <div class="process-map" aria-hidden="true">
+              <span class="process-map-rail"></span><span class="process-map-fill"></span>
+              <div class="process-map-node" data-process-node="0"><i></i><span><small>01</small>PLAN · GOVERN</span></div>
+              <div class="process-map-node" data-process-node="1"><i></i><span><small>02</small>PEOPLE · ASSETS</span></div>
+              <div class="process-map-node" data-process-node="2"><i></i><span><small>03</small>SERVICE · CHANGE</span></div>
+              <div class="process-map-node" data-process-node="3"><i></i><span><small>04</small>DATA · RESILIENCE</span></div>
+            </div>
+            <div class="process-visual-bottom"><span>CONTROLLED</span><i></i><span>MEASURED</span><i></i><span>RECOVERABLE</span></div>
+            <div class="process-visual-caption"><span>OPERATING PRINCIPLE</span><strong>Make ownership visible.<br>Make recovery deliberate.</strong></div>
+          </aside>
+          <div class="process-track">
+          <article class="process-step reveal" id="process-01" data-process-step="0">
+            <div class="process-step-head"><span class="process-step-index">01</span><span class="process-step-label">PLAN / GOVERN</span><span class="process-step-marker" aria-hidden="true"></span></div>
+            <h3>Define scope and govern change</h3><p class="process-step-summary">Make the work, technical direction and change controls clear before delivery.</p>
+            <div class="process-details">
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">SOW</span><strong>Statement of Work</strong></div>
+              <p>Defines scope, deliverables, responsibilities, dependencies and acceptance criteria.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">ARB</span><strong>Architecture Review Board</strong></div>
+              <p>Checks that a proposed design fits architecture, standards and security requirements.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">CAB</span><strong>Change Advisory Board</strong></div>
+              <p>Reviews a planned change’s risk, timing, impact, dependencies and readiness.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">MCR</span><strong>Major Change Review</strong></div>
+              <p>Adds focused scrutiny for high-impact changes; triggers vary by organization.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">PROCESS</span><strong>Validation rings</strong></div>
+              <p>Rolls a change out in stages—from a small pilot to wider groups—with stop and rollback criteria.</p>
+            </article>
+            </div>
+          </article>
+          <article class="process-step reveal" id="process-02" data-process-step="1">
+            <div class="process-step-head"><span class="process-step-index">02</span><span class="process-step-label">PEOPLE / ASSETS</span><span class="process-step-marker" aria-hidden="true"></span></div>
+            <h3>Manage people, devices and access</h3><p class="process-step-summary">Connect user events with the device, identity and access lifecycle.</p>
+            <div class="process-details">
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">PROCESS</span><strong>Onboarding</strong></div>
+              <p>Prepare identity, accounts, devices and role-based access before a person starts.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">PROCESS</span><strong>Offboarding</strong></div>
+              <p>Remove access promptly, recover company assets and retain required records.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">LIFECYCLE</span><strong>User & asset lifecycle</strong></div>
+              <p>Track each user and asset from request and assignment through support, refresh and retirement.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">BYOD</span><strong>Bring Your Own Device</strong></div>
+              <p>Let employees use personal devices under defined security, access and support policies.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">COBO</span><strong>Corporate-Owned, Business-Only</strong></div>
+              <p>Organization-owned devices are managed for work use only.</p>
+            </article>
+            </div>
+          </article>
+          <article class="process-step reveal" id="process-03" data-process-step="2">
+            <div class="process-step-head"><span class="process-step-index">03</span><span class="process-step-label">SERVICE / CHANGE</span><span class="process-step-marker" aria-hidden="true"></span></div>
+            <h3>Operate, measure and improve</h3><p class="process-step-summary">Set expectations, handle incidents and make changes with a clear record of outcomes.</p>
+            <div class="process-details">
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">SLA</span><strong>Service Level Agreement</strong></div>
+              <p>Documents expected service levels, response targets, availability and responsibilities.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">PROCESS</span><strong>Change Management</strong></div>
+              <p>Assess impact and risk; plan implementation, validation, communication and rollback.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">MTTR</span><strong>Mean Time to Restore</strong></div>
+              <p>Tracks the average time to restore service after an interruption; define the start and end points.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">RCA</span><strong>Root Cause Analysis</strong></div>
+              <p>Examines contributing causes and records corrective actions to reduce repeat incidents.</p>
+            </article>
+            </div>
+          </article>
+          <article class="process-step reveal" id="process-04" data-process-step="3">
+            <div class="process-step-head"><span class="process-step-index">04</span><span class="process-step-label">DATA / RESILIENCE</span><span class="process-step-marker" aria-hidden="true"></span></div>
+            <h3>Retain, back up and recover</h3><p class="process-step-summary">Protect information and prove that essential services can be restored.</p>
+            <div class="process-details">
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">PROCESS</span><strong>Data Retention</strong></div>
+              <p>Defines how long information is kept, how it is protected and when it is securely disposed.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">PROCESS</span><strong>Backup</strong></div>
+              <p>Creates controlled, recoverable copies of data and configuration, separated from production.</p>
+            </article>
+<article class="process-detail">
+              <div class="process-term"><span class="process-code">PROCESS</span><strong>Recovery</strong></div>
+              <p>Restores data and services, verifies integrity and confirms the service is usable.</p>
+            </article>
+            </div>
+          </article>
+          </div>
+        </div>
+        <p class="process-note">Governance forum names and decision rights vary by organization. The consistent practice is clear ownership, recorded risk, staged validation and a workable rollback path.</p>
       </div>
     </section>
+
     <section class="career" id="career">
       <div class="wrap">
         <div class="career-top reveal"><div><div class="index">03 / Career path</div><h2>Hands-on experience. Wider perspective.</h2></div><p>11+ years in IT infrastructure and operations, including 6+ years partnering with executives on CapEx, OpEx and business-optimized technology decisions.</p></div>
@@ -352,6 +517,20 @@
         let busy=false;
         const updateScroll=()=>{if(!hero)return;const r=hero.getBoundingClientRect(),range=Math.max(1,r.height-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/range));hero.style.setProperty("--story-progress",p);hero.style.setProperty("--hero-copy-opacity",Math.max(0,1-p*2.4));hero.style.setProperty("--note-opacity",Math.max(0,1-p*1.4));hero.style.setProperty("--story-offset",(-p*42)+"px");hero.style.setProperty("--stage-scale",1+p*.055);hero.style.setProperty("--note-offset",(-p*22)+"px");hero.style.setProperty("--story-percent",(p*100)+"%");if(door)door.style.transform="translateX("+(p*78)+"px) rotate("+(-p*2.2)+"deg)";stage.style.setProperty("--open",p)};
         window.addEventListener("scroll",()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{updateScroll();busy=false})},{passive:true});updateScroll();
+      }
+      const processSection=document.querySelector(".process-section");
+      if(processSection){
+        const processSteps=[...processSection.querySelectorAll("[data-process-step]")],mapNodes=[...processSection.querySelectorAll("[data-process-node]")],fill=processSection.querySelector(".process-map-fill"),visual=processSection.querySelector(".process-visual");
+        const activate=index=>{mapNodes.forEach((n,i)=>{n.classList.toggle("is-active",i===index);n.classList.toggle("is-done",i<index)});if(fill)processSection.style.setProperty("--process-fill",((index+.12)/Math.max(1,mapNodes.length))*100+"%")};
+        if("IntersectionObserver"in window){
+          const processObserver=new IntersectionObserver(entries=>{const visible=entries.filter(e=>e.isIntersecting).sort((a,b)=>Math.abs(a.boundingClientRect.top-window.innerHeight*.45)-Math.abs(b.boundingClientRect.top-window.innerHeight*.45));if(visible.length)activate(processSteps.indexOf(visible[0].target))},{rootMargin:"-28% 0px -48% 0px",threshold:0});
+          processSteps.forEach(s=>processObserver.observe(s));
+        }else activate(0);
+        if(visual&&!reduce.matches){
+          let processBusy=false;
+          const moveProcessLayers=()=>{const r=processSection.getBoundingClientRect(),span=Math.max(1,r.height-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/span));processSection.style.setProperty("--process-drift",((.5-p)*24)+"px");processBusy=false};
+          window.addEventListener("scroll",()=>{if(processBusy)return;processBusy=true;requestAnimationFrame(moveProcessLayers)},{passive:true});moveProcessLayers();
+        }
       }
       const nodes=document.querySelectorAll(".reveal");
       if("IntersectionObserver"in window&&!reduce.matches){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");io.unobserve(e.target)}}),{threshold:.13});nodes.forEach(n=>io.observe(n))}
