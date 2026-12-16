@@ -220,14 +220,10 @@
     .process-visual-top span+span{color:var(--green)}
     .process-orbit{position:absolute;border:1px solid #8396c429;border-radius:50%;left:50%;top:47%;pointer-events:none;transform:translate(-50%,-50%) translateY(var(--process-drift,0px))}
     .process-orbit-a{width:310px;height:310px}.process-orbit-b{width:430px;height:430px;border-style:dashed;opacity:.65}
-    .process-float{position:absolute;z-index:2;padding:8px 10px;border:1px solid #46536d;border-radius:7px;background:#151a23;color:#c8d4f7;font:600 .52rem var(--mono);letter-spacing:.05em;box-shadow:0 7px 20px #0005;transition:translate .18s ease-out}
-    .process-float-a{top:20%;right:8%;translate:0 calc(var(--process-drift,0px)*-.35);transform:rotate(3deg)}
-    .process-float-b{top:53%;left:4%;translate:0 calc(var(--process-drift,0px)*.45);transform:rotate(-3deg)}
-    .process-float-c{bottom:22%;right:9%;translate:0 calc(var(--process-drift,0px)*-.25);transform:rotate(2deg)}
     .process-map{position:absolute;left:clamp(25px,5vw,65px);top:17%;bottom:22%;width:calc(100% - clamp(50px,10vw,130px));display:flex;flex-direction:column;justify-content:space-between;padding-left:34px}
     .process-map-rail,.process-map-fill{position:absolute;left:8px;top:12px;width:1px;height:calc(100% - 24px);background:#45516c}
     .process-map-fill{height:var(--process-fill,0%);max-height:calc(100% - 24px);background:linear-gradient(180deg,#b8ef79,#8299ff);box-shadow:0 0 12px #91a5ff75;transition:height .6s cubic-bezier(.2,.7,.2,1)}
-    .process-map-node{display:flex;align-items:center;min-height:46px;gap:13px;color:#7f8999;transition:color .28s ease,transform .28s ease;transform:translateY(calc(var(--process-drift,0px)*.18))}
+    .process-map-node{display:flex;align-items:center;min-height:46px;gap:13px;padding-left:12px;color:#7f8999;transition:color .28s ease,transform .28s ease;transform:translateY(calc(var(--process-drift,0px)*.18))}
     .process-map-node i{position:absolute;left:0;width:17px;height:17px;border:1px solid #66718b;border-radius:50%;background:#151a23;box-shadow:0 0 0 5px #151a23;transition:background .25s,border-color .25s,box-shadow .25s}
     .process-map-node i:after{content:"";position:absolute;inset:5px;border-radius:50%;background:#79849a}
     .process-map-node small{display:block;margin-bottom:5px;color:#8392bd;font:600 .55rem var(--mono);letter-spacing:.1em}
@@ -259,8 +255,8 @@
     .process-detail p{margin:7px 0 0 56px;color:#959eac;font-size:.7rem;line-height:1.5}
     .process-note{margin:25px 0 0;color:#828c9d;font-size:.7rem;max-width:730px}
     @media(max-width:960px){.process-heading{grid-template-columns:1fr .8fr;gap:34px}.process-layout{grid-template-columns:minmax(240px,.74fr) minmax(0,1.26fr);gap:26px}.process-visual{padding:21px;min-height:560px}.process-details{grid-template-columns:1fr}.process-step{padding:23px}.process-detail{padding:12px 0}}
-    @media(max-width:760px){.process-section{padding:75px 0}.process-heading{grid-template-columns:1fr;gap:17px;margin-bottom:28px}.process-heading p{font-size:.92rem}.process-layout{grid-template-columns:1fr;gap:19px}.process-visual{position:relative;top:auto;height:370px;min-height:370px;border-radius:15px}.process-orbit-a{width:240px;height:240px}.process-orbit-b{width:330px;height:330px}.process-map{top:20%;bottom:25%;left:28px;width:calc(100% - 56px)}.process-map-node span{font-size:.81rem}.process-float{font-size:.47rem}.process-float-a{top:17%;right:6%}.process-float-b{top:55%;left:4%}.process-float-c{bottom:23%;right:6%}.process-visual-bottom{bottom:18%;left:20px;right:20px;font-size:.41rem}.process-visual-caption{left:20px;right:20px;bottom:18px}.process-track{gap:12px}.process-step{padding:20px;border-radius:14px}.process-step h3{font-size:1.2rem}.process-details{grid-template-columns:1fr}.process-detail p{margin-left:56px;font-size:.73rem}.process-note{font-size:.68rem;margin-top:20px}}
-    @media(max-width:390px){.process-visual{height:345px;min-height:345px;padding:18px}.process-visual-bottom{gap:5px;font-size:.37rem}.process-map{left:22px;width:calc(100% - 44px)}.process-float{padding:7px 8px}.process-step{padding:17px}.process-term strong{font-size:.73rem}.process-detail p{margin-left:0}}
+    @media(max-width:760px){.process-section{padding:75px 0}.process-heading{grid-template-columns:1fr;gap:17px;margin-bottom:28px}.process-heading p{font-size:.92rem}.process-layout{grid-template-columns:1fr;gap:19px}.process-visual{position:relative;top:auto;height:370px;min-height:370px;border-radius:15px}.process-orbit-a{width:240px;height:240px}.process-orbit-b{width:330px;height:330px}.process-map{top:20%;bottom:25%;left:28px;width:calc(100% - 56px)}.process-map-node span{font-size:.81rem}.process-visual-bottom{bottom:18%;left:20px;right:20px;font-size:.41rem}.process-visual-caption{left:20px;right:20px;bottom:18px}.process-track{gap:12px}.process-step{padding:20px;border-radius:14px}.process-step h3{font-size:1.2rem}.process-details{grid-template-columns:1fr}.process-detail p{margin-left:56px;font-size:.73rem}.process-note{font-size:.68rem;margin-top:20px}}
+    @media(max-width:390px){.process-visual{height:345px;min-height:345px;padding:18px}.process-visual-bottom{gap:5px;font-size:.37rem}.process-map{left:22px;width:calc(100% - 44px)}.process-step{padding:17px}.process-term strong{font-size:.73rem}.process-detail p{margin-left:0}}
   </style>
 </head>
 <body>
@@ -328,9 +324,6 @@
           <aside class="process-visual reveal" aria-label="Four-stage IT operations process map">
             <div class="process-orbit process-orbit-a" aria-hidden="true"></div><div class="process-orbit process-orbit-b" aria-hidden="true"></div>
             <div class="process-visual-top"><span>OPERATIONS / CONTROL FLOW</span><span>04 STAGES</span></div>
-            <div class="process-float process-float-a" aria-hidden="true">SCOPE / RISK</div>
-            <div class="process-float process-float-b" aria-hidden="true">PILOT / VALIDATE</div>
-            <div class="process-float process-float-c" aria-hidden="true">RESTORE / LEARN</div>
             <div class="process-map" aria-hidden="true">
               <span class="process-map-rail"></span><span class="process-map-fill"></span>
               <div class="process-map-node" data-process-node="0"><i></i><span><small>01</small>PLAN · GOVERN</span></div>
@@ -363,7 +356,7 @@
               <p>Adds focused scrutiny for high-impact changes; triggers vary by organization.</p>
             </article>
 <article class="process-detail">
-              <div class="process-term"><span class="process-code">PROCESS</span><strong>Validation rings</strong></div>
+              <div class="process-term"><span class="process-code">RINGS</span><strong>Validation rings</strong></div>
               <p>Rolls a change out in stages—from a small pilot to wider groups—with stop and rollback criteria.</p>
             </article>
             </div>
@@ -373,11 +366,11 @@
             <h3>Manage people, devices and access</h3><p class="process-step-summary">Connect user events with the device, identity and access lifecycle.</p>
             <div class="process-details">
 <article class="process-detail">
-              <div class="process-term"><span class="process-code">PROCESS</span><strong>Onboarding</strong></div>
+              <div class="process-term"><span class="process-code">JOINER</span><strong>Onboarding</strong></div>
               <p>Prepare identity, accounts, devices and role-based access before a person starts.</p>
             </article>
 <article class="process-detail">
-              <div class="process-term"><span class="process-code">PROCESS</span><strong>Offboarding</strong></div>
+              <div class="process-term"><span class="process-code">LEAVER</span><strong>Offboarding</strong></div>
               <p>Remove access promptly, recover company assets and retain required records.</p>
             </article>
 <article class="process-detail">
@@ -403,7 +396,7 @@
               <p>Documents expected service levels, response targets, availability and responsibilities.</p>
             </article>
 <article class="process-detail">
-              <div class="process-term"><span class="process-code">PROCESS</span><strong>Change Management</strong></div>
+              <div class="process-term"><span class="process-code">CHANGE</span><strong>Change Management</strong></div>
               <p>Assess impact and risk; plan implementation, validation, communication and rollback.</p>
             </article>
 <article class="process-detail">
@@ -421,15 +414,15 @@
             <h3>Retain, back up and recover</h3><p class="process-step-summary">Protect information and prove that essential services can be restored.</p>
             <div class="process-details">
 <article class="process-detail">
-              <div class="process-term"><span class="process-code">PROCESS</span><strong>Data Retention</strong></div>
+              <div class="process-term"><span class="process-code">RETAIN</span><strong>Data Retention</strong></div>
               <p>Defines how long information is kept, how it is protected and when it is securely disposed.</p>
             </article>
 <article class="process-detail">
-              <div class="process-term"><span class="process-code">PROCESS</span><strong>Backup</strong></div>
+              <div class="process-term"><span class="process-code">BACKUP</span><strong>Backup</strong></div>
               <p>Creates controlled, recoverable copies of data and configuration, separated from production.</p>
             </article>
 <article class="process-detail">
-              <div class="process-term"><span class="process-code">PROCESS</span><strong>Recovery</strong></div>
+              <div class="process-term"><span class="process-code">RESTORE</span><strong>Recovery</strong></div>
               <p>Restores data and services, verifies integrity and confirms the service is usable.</p>
             </article>
             </div>
