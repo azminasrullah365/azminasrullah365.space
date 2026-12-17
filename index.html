@@ -290,6 +290,19 @@
   
     .process-heading p,.career-top p,.stack-intro p{text-align:right;justify-self:end}
     @media(max-width:760px){.process-heading p,.career-top p,.stack-intro p{justify-self:stretch}}
+  
+    .lab-machine{max-width:520px;transform:none}
+    .lab-machine:hover{transform:translateY(-4px)}
+    .mini-pc-art{display:block;width:100%;height:auto;overflow:visible;animation:mini-pc-float 7s ease-in-out infinite}
+    .mini-pc-art .mini-pc-asus{animation:mini-pc-bob 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    .mini-pc-art .mini-pc-msi{animation:mini-pc-bob 7s ease-in-out -2.2s infinite;transform-box:fill-box;transform-origin:center}
+    .mini-pc-art .mini-led{transform-box:fill-box;transform-origin:center;animation:mini-led-pulse 1.8s ease-in-out infinite}
+    .mini-pc-art .led-2{animation-delay:.45s}.mini-pc-art .led-3{animation-delay:.9s}
+    @keyframes mini-pc-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    @keyframes mini-pc-bob{0%,100%{translate:0 0}50%{translate:0 -2px}}
+    @keyframes mini-led-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @media(max-width:760px){.lab-machine{max-width:500px}}
+    @media(prefers-reduced-motion:reduce){.mini-pc-art,.mini-pc-art .mini-pc-asus,.mini-pc-art .mini-pc-msi,.mini-pc-art .mini-led{animation:none!important}}
   </style>
 </head>
 <body>
@@ -546,7 +559,60 @@
     <section class="lab" id="lab">
       <div class="wrap lab-inner">
         <div class="reveal"><div class="index">05 / A work in progress</div><h2>Learning to bring AI closer to the work.</h2><p class="lab-copy">I’m exploring generative AI while developing skills in agentic AI and AI engineering through self-hosted lab projects. I’m also gaining exposure to the GPU and server infrastructure behind AI.</p><p class="lab-note">A privacy-conscious direction: learning how on-premises AI could support useful experiences for teams across departments.</p><div class="learning-track"><h3>Currently developing skills in</h3><ul><li>Microsoft AI Transformation Leader (AB-731) Professional Certificate</li><li>AI Governance &amp; ISO 42001 Readiness for GRC, Audit, &amp; Legal Specialization</li></ul></div></div>
-        <div class="lab-machine reveal delay" aria-label="Illustration of a local AI server"><div class="gpu-rack"><div class="gpu-title"><span>Self-hosted AI / lab 01</span><span>Local</span></div><div class="gpu-unit"><span class="fan">GPU</span><strong>Compute server</strong><span class="gpu-leds"><i></i><i></i><i></i></span></div><div class="gpu-unit"><span class="fan">LLM</span><strong>Local models</strong><span class="gpu-leds"><i></i><i></i></span></div><div class="gpu-unit"><span class="fan">API</span><strong>Team access</strong><span class="gpu-leds"><i></i><i></i><i></i></span></div></div></div>
+        <div class="lab-machine reveal delay">
+          <svg class="mini-pc-art" viewBox="0 0 520 450" role="img" aria-labelledby="mini-pc-title mini-pc-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="mini-pc-title">Illustrative stack of AI mini PC form factors</title>
+            <desc id="mini-pc-desc">A stylized vector stack with examples labeled Apple Mac mini, ASUS Ascent GX10, and MSI PRO MAX EDGE AI+. Illustrative product references.</desc>
+            <defs>
+              <linearGradient id="pc-metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f2f4fb"/><stop offset="1" stop-color="#b9c4df"/></linearGradient>
+              <linearGradient id="pc-asus" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#343d59"/><stop offset="1" stop-color="#151b2c"/></linearGradient>
+              <linearGradient id="pc-msi" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30394a"/><stop offset="1" stop-color="#111722"/></linearGradient>
+              <filter id="pc-shadow" x="-30%" y="-30%" width="160%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+            </defs>
+            <circle cx="270" cy="218" r="174" fill="#dce4ff" opacity=".09"/>
+            <circle cx="270" cy="218" r="174" fill="none" stroke="#dce4ff" stroke-opacity=".18"/>
+            <circle cx="270" cy="218" r="137" fill="none" stroke="#dce4ff" stroke-opacity=".12"/>
+            <ellipse cx="270" cy="390" rx="180" ry="24" fill="#10162e" opacity=".55" filter="url(#pc-shadow)"/>
+            <text x="52" y="48" fill="#e8ecff" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.4">AI MINI PC / EXAMPLE FORM FACTORS</text>
+            <text x="468" y="48" text-anchor="end" fill="#c7f286" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.2">LOCAL AI</text>
+            <path d="M52 62H468" stroke="#c6d2ff" stroke-opacity=".36"/>
+            <g class="mini-pc-msi">
+              <path d="M78 304 99 289h331l-22 15z" fill="#566176" stroke="#9aa8c8" stroke-width="1.4"/>
+              <path d="M78 304h330v64H78z" fill="url(#pc-msi)" stroke="#8996b3" stroke-width="1.5"/>
+              <path d="m408 304 22-15v63l-22 16z" fill="#111722" stroke="#8996b3" stroke-width="1.4"/>
+              <rect x="94" y="318" width="15" height="37" rx="3" fill="#c7f286"/>
+              <text x="127" y="331" fill="#eef2fb" font-family="monospace" font-size="12" font-weight="700" letter-spacing=".7">MSI · PRO MAX EDGE AI+</text>
+              <text x="127" y="349" fill="#aebbd7" font-family="monospace" font-size="8" letter-spacing="1">COMPACT AI WORKSTATION</text>
+              <g stroke="#8490a8" stroke-width="1.3" opacity=".8"><path d="m374 318 21-10m-21 17 21-10m-21 17 21-10m-21 17 21-10"/></g>
+              <circle class="mini-led led-3" cx="396" cy="353" r="3" fill="#c7f286"/>
+            </g>
+            <g class="mini-pc-asus">
+              <path d="M107 216 128 201h294l-22 15z" fill="#687598" stroke="#aab7d7" stroke-width="1.4"/>
+              <path d="M107 216h293v59H107z" fill="url(#pc-asus)" stroke="#8d9bbb" stroke-width="1.5"/>
+              <path d="m400 216 22-15v58l-22 16z" fill="#121827" stroke="#8d9bbb" stroke-width="1.4"/>
+              <circle cx="131" cy="245" r="8" fill="none" stroke="#9eb0ff" stroke-width="1.5"/>
+              <path d="m127 245 4-4 4 4-4 4z" fill="#c7f286"/>
+              <text x="151" y="240" fill="#eef2fb" font-family="monospace" font-size="11" font-weight="700" letter-spacing=".5">ASUS · ASCENT GX10</text>
+              <text x="151" y="258" fill="#aebbd7" font-family="monospace" font-size="8" letter-spacing="1">DESKTOP AI SUPERCOMPUTER</text>
+              <g stroke="#7786a5" stroke-width="1.2" opacity=".78"><path d="M362 231h23m-23 6h23m-23 6h23m-23 6h23"/></g>
+              <circle class="mini-led led-2" cx="388" cy="263" r="3" fill="#c7f286"/>
+            </g>
+            <g class="mini-pc-apple">
+              <path d="M153 135 174 120h238l-21 15z" fill="#fff" stroke="#fff" stroke-opacity=".75" stroke-width="1.4"/>
+              <path d="M153 135h238v49H153z" fill="url(#pc-metal)" stroke="#f4f6ff" stroke-width="1.5"/>
+              <path d="m391 135 21-15v49l-21 15z" fill="#99a7c8" stroke="#e4e9f8" stroke-width="1.4"/>
+              <circle cx="174" cy="160" r="3.5" fill="#65738f"/>
+              <text x="194" y="157" fill="#202a42" font-family="monospace" font-size="11" font-weight="700" letter-spacing=".7">APPLE · MAC MINI</text>
+              <text x="194" y="173" fill="#53617c" font-family="monospace" font-size="8" letter-spacing="1">SMALL-FORM DESKTOP</text>
+              <g fill="#56627a"><circle cx="358" cy="160" r="2.3"/><circle cx="369" cy="160" r="2.3"/><circle cx="380" cy="160" r="2.3"/></g>
+            </g>
+            <path d="M91 382H429" stroke="#c7f286" stroke-opacity=".62" stroke-width="1.3"/>
+            <circle class="mini-led led-1" cx="91" cy="382" r="3" fill="#c7f286"/><circle cx="429" cy="382" r="3" fill="#c7f286"/>
+            <text x="92" y="405" fill="#eef2fb" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1">SELF-HOSTED</text>
+            <text x="260" y="405" text-anchor="middle" fill="#c5cee6" font-family="monospace" font-size="9" letter-spacing="1">GPU · LOCAL MODELS</text>
+            <text x="428" y="405" text-anchor="end" fill="#eef2fb" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1">ON-PREMISES</text>
+          </svg>
+        </div>
       </div>
     </section>
     <section class="closing wrap" id="contact">
