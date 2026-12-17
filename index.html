@@ -20,7 +20,7 @@
     .mainnav a{padding:8px 15px;border-radius:99px;text-decoration:none;font-weight:650;font-size:.78rem;transition:background .2s,color .2s}.mainnav a:hover{background:var(--ink);color:#fff}.hello{justify-self:end;padding:9px 9px 9px 15px}.hello span{background:var(--blue);color:#fff;padding:7px 12px;border-radius:99px}
     .hero{min-height:100vh;display:flex;align-items:center;flex-direction:column;text-align:center;padding:145px 24px 34px;position:relative;isolation:isolate}
     .hero-overline{font:600 .68rem var(--mono);text-transform:uppercase;letter-spacing:.13em;color:#696c70;display:flex;align-items:center;gap:9px}.live-dot{width:7px;height:7px;border-radius:50%;background:#75bb50;box-shadow:0 0 0 4px #75bb5020}
-    .hero h1{font-size:clamp(3rem,6.7vw,6.9rem);line-height:.94;letter-spacing:-.085em;max-width:1080px;margin:25px 0 14px;font-weight:820}.hero h1 span{display:block;color:#989a9c}.hero-sub{font-size:1rem;color:#66696c;max-width:600px;margin:0}.hero-sub strong{color:var(--ink);font-weight:700}.hero-stage{width:min(780px,100%);height:460px;position:relative;margin:0 auto;perspective:900px}.stage-halo{position:absolute;width:370px;height:370px;border-radius:50%;background:#f2f4ff;left:50%;top:50%;transform:translate(-50%,-48%)}.stage-floor{position:absolute;width:520px;max-width:85%;height:34px;bottom:36px;left:50%;transform:translateX(-50%);border-radius:50%;background:#d8dcf2;filter:blur(15px);opacity:.7}
+    .hero h1{font-size:clamp(3rem,6.7vw,6.9rem);line-height:.94;letter-spacing:-.085em;max-width:1080px;margin:25px 0 14px;font-weight:820}.hero h1 span{display:block;color:#989a9c}.hero-sub{font-size:1rem;color:#66696c;max-width:600px;margin:0}.hero-sub strong{color:var(--ink);font-weight:700}.hero-stage{width:min(780px,100%);height:460px;position:relative;margin:0 auto;perspective:900px}.stage-floor{position:absolute;width:520px;max-width:85%;height:34px;bottom:36px;left:50%;transform:translateX(-50%);border-radius:50%;background:#d8dcf2;filter:blur(15px);opacity:.7}
     .server-art{width:min(530px,92%);height:auto;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) translate(var(--px,0px),var(--py,0px)) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transform-style:preserve-3d;transition:transform .12s ease-out;overflow:visible}
     .server-light{animation:blink 2.4s ease-in-out infinite}.server-light:nth-of-type(2n){animation-delay:-1.2s}.data-dash{stroke-dasharray:4 8;animation:flow 8s linear infinite}
     .art-note{position:absolute;z-index:2;padding:8px 12px;border:1.5px solid #222;border-radius:6px 10px 7px 9px;background:#fff;font:600 .63rem var(--mono);letter-spacing:.02em;color:#252525;box-shadow:2px 3px 0 #222;white-space:nowrap;transition:transform .3s}.art-note.n1{left:4%;top:31%;transform:rotate(-5deg)}.art-note.n2{right:1%;top:23%;transform:rotate(4deg)}.art-note.n3{right:7%;bottom:21%;transform:rotate(-3deg)}.art-note.n4{left:8%;bottom:18%;transform:rotate(3deg)}
@@ -305,8 +305,8 @@
     @media(prefers-reduced-motion:reduce){.mini-pc-art,.mini-pc-art .mini-pc-asus,.mini-pc-art .mini-pc-msi,.mini-pc-art .mini-led{animation:none!important}}
   
     .security-focus{padding-block:clamp(4rem,8vw,8rem);background:#111318}
-    .security-intro{display:grid;grid-template-columns:1fr .82fr;gap:3rem;align-items:end;margin:1.5rem 0 2.5rem}
-    .security-intro h2{font-size:clamp(2.3rem,4.4vw,4rem);line-height:.98;letter-spacing:-.055em;max-width:13ch;margin:0;text-align:left;justify-self:start}
+    .security-intro{display:grid;grid-template-columns:1fr;gap:0;align-items:center;margin:1.5rem 0 2.5rem}
+    .security-intro h2{font-size:clamp(2.3rem,4.4vw,4rem);line-height:.98;letter-spacing:-.055em;max-width:17ch;margin:0 auto;text-align:center;justify-self:center}
     .security-intro p{font-size:1.08rem;line-height:1.65;color:#aeb4c0;width:100%;max-width:none;margin:0;text-align:justify;text-align-last:right;justify-self:stretch}
     .security-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #353943;border-bottom:1px solid #353943}
     .security-cards article{padding:1.5rem;border-right:1px solid #353943}.security-cards article:first-child{padding-left:0}.security-cards article:last-child{border:0}
@@ -330,32 +330,60 @@
       <h1 id="hero-title">Secure operations.<span>Clear, accountable controls.</span></h1>
       <p class="hero-sub"><strong>11+ years in IT infrastructure and operations.</strong> Bringing practical security into resilient, well-managed enterprise environments.</p>
       <div class="hero-stage" id="hero-stage">
-        <div class="stage-halo"></div><div class="stage-floor"></div>
+        <div class="stage-floor"></div>
         <svg class="server-art" id="server-art" viewBox="0 0 600 470" role="img" aria-labelledby="server-title server-desc" xmlns="http://www.w3.org/2000/svg">
-          <title id="server-title">Azmi's connected infrastructure illustration</title><desc id="server-desc">A clean illustration of a multi-platform enterprise server rack with four active compute systems.</desc>
-          <defs><linearGradient id="cabinet" x1="0" x2="1"><stop stop-color="#4b5360"/><stop offset="1" stop-color="#252a33"/></linearGradient><linearGradient id="racktop" x1="0" x2="1"><stop stop-color="#586273"/><stop offset="1" stop-color="#3b4350"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter></defs>
-          <ellipse cx="300" cy="418" rx="142" ry="21" fill="#68718f" opacity=".17" filter="url(#shadow)"/>
-          <g transform="translate(175 58)">
-            <path d="M38 36 203 0l94 40-166 39z" fill="url(#racktop)" stroke="#7c879a" stroke-width="3"/>
-            <path d="m131 79 166-39v293l-166 43z" fill="#343a45" stroke="#7c879a" stroke-width="3"/>
-            <path d="m38 36 93 43v297l-93-48z" fill="#414957" stroke="#7c879a" stroke-width="3"/>
-            <path d="m53 53 70 32v265l-70-36z" fill="#292e38" stroke="#788294" stroke-width="1.5"/>
-            <path d="m63 67 49 22v47l-49-22zM63 149l49 22v47l-49-22zM63 231l49 22v47l-49-22z" fill="#252b35" stroke="#858a95" stroke-width="1.2"/>
-            <g stroke="#757a85" stroke-width="2"><path d="m73 81 28 13m-28-5 28 13m-28 72 28 13m-28-5 28 13m-28 72 28 13m-28-5 28 13"/></g>
-            <g fill="#a9e476"><circle class="server-light" cx="69" cy="124" r="3"/><circle class="server-light" cx="69" cy="206" r="3"/><circle class="server-light" cx="69" cy="288" r="3"/><circle class="server-light" cx="118" cy="114" r="2.5"/><circle class="server-light" cx="118" cy="196" r="2.5"/><circle class="server-light" cx="118" cy="278" r="2.5"/></g>
-            <g id="server-door" class="server-door">
-              <path d="m131 79 166-39v293l-166 43z" fill="url(#cabinet)" stroke="#7c879a" stroke-width="3"/>
-              <path d="m146 95 136-32v254l-136 35z" fill="#242a33" stroke="#778194" stroke-width="1.4"/>
-              <g fill="#1b2029" stroke="#7e899d" stroke-width="1.2">
-                <path d="m155 107 119-28v43l-119 28z"/><path d="m155 167 119-28v43l-119 28z"/><path d="m155 227 119-28v43l-119 28z"/><path d="m155 287 119-28v43l-119 28z"/>
-              </g>
-              <g stroke="#626773" stroke-width="2"><path d="m169 116 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17"/></g>
-              <g fill="#a9e476"><circle class="server-light" cx="261" cy="110" r="3"/><circle class="server-light" cx="261" cy="170" r="3"/><circle class="server-light" cx="261" cy="230" r="3"/><circle class="server-light" cx="261" cy="290" r="3"/></g>
-              <path d="m286 177 6-2v32l-6 2z" fill="#d7d9df"/>
-            </g>
-            <g fill="#e8ecf5" font-family="monospace" font-size="8" font-weight="700"><text x="183" y="130">HV-01</text><text x="183" y="190">VM-02</text><text x="183" y="250">CT-03</text><text x="183" y="310">AI-04</text></g>
-            
+          <title id="server-title">Enterprise network and server rack</title>
+          <desc id="server-desc">A detailed open rack with router, firewall, network switches, patch panels and cables, servers, power distribution, and UPS equipment.</desc>
+          <defs>
+            <linearGradient id="rack-frame" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8993a4"/><stop offset=".18" stop-color="#343c49"/><stop offset=".82" stop-color="#252c37"/><stop offset="1" stop-color="#8b96a8"/></linearGradient>
+            <linearGradient id="rack-device" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#414b5b"/><stop offset="1" stop-color="#1b222c"/></linearGradient>
+            <linearGradient id="rack-top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#707b8d"/><stop offset="1" stop-color="#313946"/></linearGradient>
+            <filter id="rack-shadow" x="-25%" y="-30%" width="150%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+            <pattern id="rack-vents" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M2 1v6M6 1v6" stroke="#8994a4" stroke-opacity=".65" stroke-width="1"/></pattern>
+          </defs>
+          <ellipse cx="300" cy="430" rx="185" ry="17" fill="#080b11" opacity=".65" filter="url(#rack-shadow)"/>
+          <!-- Cabinet frame -->
+          <path d="M150 54 393 18l74 32-246 42z" fill="url(#rack-top)" stroke="#8d98aa" stroke-width="3"/>
+          <path d="m221 92 246-42v320l-246 48z" fill="#222a35" stroke="#7d899b" stroke-width="4"/>
+          <path d="m150 54 71 38v326l-71-40z" fill="#303946" stroke="#8994a6" stroke-width="4"/>
+          <path d="m160 68 50 27v304l-50-29z" fill="#141a23" stroke="#7b8799" stroke-width="2"/>
+          <path d="m225 99 232-40v307l-232 45z" fill="#111720" stroke="#9aa5b4" stroke-width="2"/>
+          <path d="m169 82 32 18v282l-32-18z" fill="url(#rack-vents)" opacity=".7"/>
+          <!-- Router -->
+          <path d="m239 108 207-36v28l-207 38z" fill="url(#rack-device)" stroke="#778396" stroke-width="2"/>
+          <path d="m250 115 42-8m-42 14 42-8" stroke="#8995a7" stroke-width="2"/>
+          <g fill="#a8e475"><circle class="server-light" cx="427" cy="83" r="3"/><circle class="server-light" cx="416" cy="85" r="3"/></g>
+          <!-- Firewall -->
+          <path d="m239 146 207-38v36l-207 39z" fill="#343b47" stroke="#8390a3" stroke-width="2"/>
+          <path d="m250 154 52-10v16l-52 10z" fill="#151b24" stroke="#778396"/>
+          <g fill="#adb8c8"><circle cx="322" cy="150" r="2"/><circle cx="331" cy="148" r="2"/><circle cx="340" cy="146" r="2"/></g>
+          <g fill="#a8e475"><circle class="server-light" cx="429" cy="126" r="3"/><circle class="server-light" cx="418" cy="128" r="3"/></g>
+          <!-- Switch with dense ports -->
+          <path d="m239 191 207-38v46l-207 39z" fill="url(#rack-device)" stroke="#8995a7" stroke-width="2"/>
+          <g fill="#121820" stroke="#7e8a9d" stroke-width=".8" transform="skewY(-10)">
+            <rect x="264" y="201" width="12" height="8" rx="1"/><rect x="281" y="198" width="12" height="8" rx="1"/><rect x="298" y="195" width="12" height="8" rx="1"/><rect x="315" y="192" width="12" height="8" rx="1"/><rect x="332" y="189" width="12" height="8" rx="1"/><rect x="349" y="186" width="12" height="8" rx="1"/><rect x="366" y="183" width="12" height="8" rx="1"/><rect x="383" y="180" width="12" height="8" rx="1"/><rect x="400" y="177" width="12" height="8" rx="1"/><rect x="417" y="174" width="12" height="8" rx="1"/>
           </g>
+          <g stroke="#d6a64f" stroke-width="2" fill="none"><path d="m271 211 0 20 34 20"/><path d="m288 208 0 29 38 22"/><path d="m305 205 0 38 43 24"/><path d="m322 202 0 47 47 26"/><path d="m339 199 0 56 50 27"/></g>
+          <!-- Patch panel and tidy cable loop -->
+          <path d="m239 247 207-39v37l-207 40z" fill="#252d38" stroke="#8a96a8" stroke-width="2"/>
+          <g fill="#111720" stroke="#9ba5b4" stroke-width=".8"><path d="m257 257 10-2v7l-10 2z"/><path d="m275 254 10-2v7l-10 2z"/><path d="m293 251 10-2v7l-10 2z"/><path d="m311 248 10-2v7l-10 2z"/><path d="m329 245 10-2v7l-10 2z"/><path d="m347 242 10-2v7l-10 2z"/><path d="m365 239 10-2v7l-10 2z"/><path d="m383 236 10-2v7l-10 2z"/></g>
+          <g stroke="#d6ad5d" stroke-width="2" fill="none"><path d="m262 264v28q0 13 12 13h83q10 0 10-10v-45"/><path d="m280 261v24q0 9 10 9h54q8 0 8-8v-40"/><path d="m298 258v18q0 5 7 5h25q6 0 6-6v-31"/></g>
+          <!-- Compute nodes -->
+          <path d="m239 291 207-39v48l-207 41z" fill="#303845" stroke="#8995a7" stroke-width="2"/>
+          <path d="m251 299 181-34v29l-181 36z" fill="#171e27" stroke="#667387"/>
+          <g fill="#202833" stroke="#657185"><rect x="260" y="302" width="68" height="14" rx="2" transform="skewY(-10)"/><rect x="337" y="287" width="82" height="14" rx="2" transform="skewY(-10)"/></g>
+          <g fill="#a8e475"><circle class="server-light" cx="415" cy="279" r="3"/><circle class="server-light" cx="405" cy="281" r="2"/></g>
+          <path d="m239 347 207-40v39l-207 42z" fill="#1b222c" stroke="#8995a7" stroke-width="2"/>
+          <path d="m252 355 180-35v22l-180 36z" fill="url(#rack-vents)"/>
+          <!-- UPS -->
+          <path d="m239 394 207-40v31l-207 43z" fill="url(#rack-device)" stroke="#919daf" stroke-width="2"/>
+          <path d="m259 401 40-8v14l-40 8z" fill="#0b1118" stroke="#657185"/>
+          <rect x="266" y="403" width="12" height="5" rx="1" fill="#a8e475"/>
+          <g fill="#161c25" stroke="#758195"><circle cx="339" cy="394" r="9"/><circle cx="364" cy="389" r="9"/><circle cx="389" cy="384" r="9"/></g>
+          <g fill="#526073"><circle cx="339" cy="394" r="4"/><circle cx="364" cy="389" r="4"/><circle cx="389" cy="384" r="4"/></g>
+          <!-- Rack feet and side details -->
+          <path d="m146 418 15 3v14l-15-3zM449 414l18-4v15l-18 4z" fill="#9aa5b6" stroke="#d6dce5"/>
+          <path d="m218 421 12 5v14l-12-5zM455 376l9-2v12l-9 2z" fill="#697589"/>
         </svg>
       </div>
       <div class="scroll-cue"><i>↓</i><span>Scroll to see what keeps it all moving</span></div>
@@ -512,7 +540,7 @@
       </div>
     </section>
 
-    <section class="security-focus section" id="security" aria-labelledby="security-title"><div class="wrap"><div class="index">03 / Security &amp; compliance</div><div class="security-intro"><h2 id="security-title">Security that works in day-to-day operations.</h2><p>My foundation is hands-on IT operations. I bring a control-minded approach to the systems, changes, and user lifecycles that security depends on.</p></div><div class="security-cards"><article><span>01 / OPERATE</span><h3>Control the fundamentals</h3><p>Identity and access, endpoint protection, patching, change management, data retention, backup, and recovery.</p></article><article><span>02 / DOCUMENT</span><h3>Make work traceable</h3><p>Clear ownership and operational records help teams understand what changed, what was protected, and what needs follow-up.</p></article><article><span>03 / ALIGN</span><h3>Build on standards</h3><p>Experience in ISO-aligned environments, with exposure to information security and privacy management concepts.</p></article></div><p class="security-note">My experience is strongest in the operational implementation of security practices; formal audit and compliance ownership should be assessed against the scope of each role.</p></div></section>
+    <section class="security-focus section" id="security" aria-labelledby="security-title"><div class="wrap"><div class="index">03 / Security &amp; compliance</div><div class="security-intro"><h2 id="security-title">Security that works in day-to-day operations.</h2></div><div class="security-cards"><article><span>01 / OPERATE</span><h3>Control the fundamentals</h3><p>Identity and access, endpoint protection, patching, change management, data retention, backup, and recovery.</p></article><article><span>02 / DOCUMENT</span><h3>Make work traceable</h3><p>Clear ownership and operational records help teams understand what changed, what was protected, and what needs follow-up.</p></article><article><span>03 / ALIGN</span><h3>Build on standards</h3><p>Experience in ISO-aligned environments, with exposure to information security and privacy management concepts.</p></article></div><p class="security-note">My experience is strongest in the operational implementation of security practices; formal audit and compliance ownership should be assessed against the scope of each role.</p></div></section>
       <section class="career" id="career">
       <div class="wrap">
         <div class="career-top reveal"><div><div class="index">04 / Career path</div><h2>Hands-on experience. Wider perspective.</h2></div><p>IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p></div>
