@@ -20,7 +20,7 @@
     .mainnav a{padding:8px 15px;border-radius:99px;text-decoration:none;font-weight:650;font-size:.78rem;transition:background .2s,color .2s}.mainnav a:hover{background:var(--ink);color:#fff}.hello{justify-self:end;padding:9px 9px 9px 15px}.hello span{background:var(--blue);color:#fff;padding:7px 12px;border-radius:99px}
     .hero{min-height:100vh;display:flex;align-items:center;flex-direction:column;text-align:center;padding:145px 24px 34px;position:relative;isolation:isolate}
     .hero-overline{font:600 .68rem var(--mono);text-transform:uppercase;letter-spacing:.13em;color:#696c70;display:flex;align-items:center;gap:9px}.live-dot{width:7px;height:7px;border-radius:50%;background:#75bb50;box-shadow:0 0 0 4px #75bb5020}
-    .hero h1{font-size:clamp(3rem,6.7vw,6.9rem);line-height:.94;letter-spacing:-.085em;max-width:1080px;margin:25px 0 14px;font-weight:820}.hero h1 span{display:block;color:#989a9c}.hero-sub{font-size:1rem;color:#66696c;max-width:600px;margin:0}.hero-sub strong{color:var(--ink);font-weight:700}.hero-stage{width:min(780px,100%);height:460px;position:relative;margin:0 auto;perspective:900px}.stage-floor{position:absolute;width:520px;max-width:85%;height:34px;bottom:36px;left:50%;transform:translateX(-50%);border-radius:50%;background:#d8dcf2;filter:blur(15px);opacity:.7}
+    .hero h1{font-size:clamp(3rem,6.7vw,6.9rem);line-height:.94;letter-spacing:-.085em;max-width:1080px;margin:25px 0 14px;font-weight:820}.hero h1 span{display:block;color:#989a9c}.hero-sub{font-size:1rem;color:#66696c;max-width:600px;margin:0}.hero-sub strong{color:var(--ink);font-weight:700}.hero-stage{width:min(780px,100%);height:460px;position:relative;margin:0 auto;perspective:900px}.stage-halo{position:absolute;width:370px;height:370px;border-radius:50%;background:#f2f4ff;left:50%;top:50%;transform:translate(-50%,-48%)}.stage-floor{position:absolute;width:520px;max-width:85%;height:34px;bottom:36px;left:50%;transform:translateX(-50%);border-radius:50%;background:#d8dcf2;filter:blur(15px);opacity:.7}
     .server-art{width:min(530px,92%);height:auto;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) translate(var(--px,0px),var(--py,0px)) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg));transform-style:preserve-3d;transition:transform .12s ease-out;overflow:visible}
     .server-light{animation:blink 2.4s ease-in-out infinite}.server-light:nth-of-type(2n){animation-delay:-1.2s}.data-dash{stroke-dasharray:4 8;animation:flow 8s linear infinite}
     .art-note{position:absolute;z-index:2;padding:8px 12px;border:1.5px solid #222;border-radius:6px 10px 7px 9px;background:#fff;font:600 .63rem var(--mono);letter-spacing:.02em;color:#252525;box-shadow:2px 3px 0 #222;white-space:nowrap;transition:transform .3s}.art-note.n1{left:4%;top:31%;transform:rotate(-5deg)}.art-note.n2{right:1%;top:23%;transform:rotate(4deg)}.art-note.n3{right:7%;bottom:21%;transform:rotate(-3deg)}.art-note.n4{left:8%;bottom:18%;transform:rotate(3deg)}
@@ -290,47 +290,53 @@
   
     .process-heading p,.career-top p,.stack-intro p{text-align:right;justify-self:end}
     @media(max-width:760px){.process-heading p,.career-top p,.stack-intro p{justify-self:stretch}}
-  
-    .lab-machine{max-width:520px;transform:none}
-    .lab-machine:hover{transform:translateY(-4px)}
-    .mini-pc-art{display:block;width:100%;height:auto;overflow:visible;animation:mini-pc-float 7s ease-in-out infinite}
-    .mini-pc-art .mini-pc-asus{animation:mini-pc-bob 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-    .mini-pc-art .mini-pc-msi{animation:mini-pc-bob 7s ease-in-out -2.2s infinite;transform-box:fill-box;transform-origin:center}
-    .mini-pc-art .mini-led{transform-box:fill-box;transform-origin:center;animation:mini-led-pulse 1.8s ease-in-out infinite}
-    .mini-pc-art .led-2{animation-delay:.45s}.mini-pc-art .led-3{animation-delay:.9s}
-    @keyframes mini-pc-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-    @keyframes mini-pc-bob{0%,100%{translate:0 0}50%{translate:0 -2px}}
-    @keyframes mini-led-pulse{0%,100%{opacity:.45}50%{opacity:1}}
-    @media(max-width:760px){.lab-machine{max-width:500px}}
-    @media(prefers-reduced-motion:reduce){.mini-pc-art,.mini-pc-art .mini-pc-asus,.mini-pc-art .mini-pc-msi,.mini-pc-art .mini-led{animation:none!important}}
-  
-    .security-focus{padding-block:clamp(4rem,8vw,8rem);background:#111318}
-    .security-intro{display:grid;grid-template-columns:1fr;gap:0;align-items:center;margin:1.5rem 0 2.5rem}
-    .security-intro h2{font-size:clamp(2.3rem,4.4vw,4rem);line-height:.98;letter-spacing:-.055em;max-width:17ch;margin:0 auto;text-align:center;justify-self:center}
-    .security-intro p{font-size:1.08rem;line-height:1.65;color:#aeb4c0;width:100%;max-width:none;margin:0;text-align:justify;text-align-last:right;justify-self:stretch}
-    .security-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #353943;border-bottom:1px solid #353943}
-    .security-cards article{padding:1.5rem;border-right:1px solid #353943}.security-cards article:first-child{padding-left:0}.security-cards article:last-child{border:0}
-    .security-cards article span,.security-note{font-family:monospace;font-size:.7rem;letter-spacing:.08em;color:#91a7ff}
-    .security-cards h3{font-size:1.2rem;margin:1.25rem 0 .6rem}.security-cards p{color:#adb3bf;line-height:1.6;margin:0}
-    .security-note{margin:1.5rem 0 0;color:#adb3bf;line-height:1.6;letter-spacing:0;font-family:inherit}
-    @media(max-width:760px){.security-intro{grid-template-columns:1fr;gap:1.2rem}.security-cards{grid-template-columns:1fr}.security-cards article,.security-cards article:first-child{padding:1.2rem 0;border-right:0;border-bottom:1px solid #353943}.security-cards article:last-child{border-bottom:0}}
-
-    @media(min-width:761px){.hero h1{font-size:clamp(3rem,5vw,5.3rem);max-width:900px;margin:20px auto 12px}}
-
-    .hero-stage{width:min(1120px,100%);height:clamp(300px,36vw,410px);margin:8px auto 0}
-    .server-art{width:min(1120px,100%);max-width:none}
-    @media(max-width:760px){.hero-stage{height:clamp(220px,58vw,330px);width:100%;overflow:hidden}.server-art{width:155%;max-width:none}}
-    @media(prefers-reduced-motion:reduce){.server-light{animation:none!important}}
-</style>
+  </style>
 </head>
 <body>
   <header class="header">
-    <nav class="mainnav" aria-label="Main navigation"><a href="#approach">Approach</a><a href="#security">Security</a><a href="#career">Career</a><a href="#stack">Stack</a><a href="#lab">AI Lab</a><a href="#contact">Contact</a></nav>
+    <a class="brand" href="#top" aria-label="Azmi Nasrullah, home"><span class="brand-icon">AN</span><span>Azmi Nasrullah</span></a>
+    <nav class="mainnav" aria-label="Main navigation"><a href="#approach">Approach</a><a href="#career">Career</a><a href="#stack">Stack</a><a href="#lab">AI Lab</a><a href="#contact">Contact</a></nav>
     <div class="avatar-float" role="img" aria-label="Illustrated portrait of Azmi Nasrullah"><img src="assets/azmi-avatar.webp" alt="" width="256" height="256" fetchpriority="high"></div>
 
   </header>
   <main id="top">
-
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-pin">
+      <div class="hero-overline"><i class="live-dot"></i> IT Infrastructure &amp; Operations Manager · Indonesia</div>
+      <h1 id="hero-title">I lead infrastructure.<span>So work keeps moving.</span></h1>
+      <p class="hero-sub"><strong>11+ years hands-on.</strong> Secure, available, multiplatform infrastructure and the operations behind it.</p>
+      <div class="hero-stage" id="hero-stage">
+        <div class="stage-halo"></div><div class="stage-floor"></div>
+        <svg class="server-art" id="server-art" viewBox="0 0 600 470" role="img" aria-labelledby="server-title server-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="server-title">Azmi's connected infrastructure illustration</title><desc id="server-desc">A clean illustration of a multi-platform enterprise server rack with four active compute systems.</desc>
+          <defs><linearGradient id="cabinet" x1="0" x2="1"><stop stop-color="#4b5360"/><stop offset="1" stop-color="#252a33"/></linearGradient><linearGradient id="racktop" x1="0" x2="1"><stop stop-color="#586273"/><stop offset="1" stop-color="#3b4350"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter></defs>
+          <ellipse cx="300" cy="418" rx="142" ry="21" fill="#68718f" opacity=".17" filter="url(#shadow)"/>
+          <g transform="translate(175 58)">
+            <path d="M38 36 203 0l94 40-166 39z" fill="url(#racktop)" stroke="#7c879a" stroke-width="3"/>
+            <path d="m131 79 166-39v293l-166 43z" fill="#343a45" stroke="#7c879a" stroke-width="3"/>
+            <path d="m38 36 93 43v297l-93-48z" fill="#414957" stroke="#7c879a" stroke-width="3"/>
+            <path d="m53 53 70 32v265l-70-36z" fill="#292e38" stroke="#788294" stroke-width="1.5"/>
+            <path d="m63 67 49 22v47l-49-22zM63 149l49 22v47l-49-22zM63 231l49 22v47l-49-22z" fill="#252b35" stroke="#858a95" stroke-width="1.2"/>
+            <g stroke="#757a85" stroke-width="2"><path d="m73 81 28 13m-28-5 28 13m-28 72 28 13m-28-5 28 13m-28 72 28 13m-28-5 28 13"/></g>
+            <g fill="#a9e476"><circle class="server-light" cx="69" cy="124" r="3"/><circle class="server-light" cx="69" cy="206" r="3"/><circle class="server-light" cx="69" cy="288" r="3"/><circle class="server-light" cx="118" cy="114" r="2.5"/><circle class="server-light" cx="118" cy="196" r="2.5"/><circle class="server-light" cx="118" cy="278" r="2.5"/></g>
+            <g id="server-door" class="server-door">
+              <path d="m131 79 166-39v293l-166 43z" fill="url(#cabinet)" stroke="#7c879a" stroke-width="3"/>
+              <path d="m146 95 136-32v254l-136 35z" fill="#242a33" stroke="#778194" stroke-width="1.4"/>
+              <g fill="#1b2029" stroke="#7e899d" stroke-width="1.2">
+                <path d="m155 107 119-28v43l-119 28z"/><path d="m155 167 119-28v43l-119 28z"/><path d="m155 227 119-28v43l-119 28z"/><path d="m155 287 119-28v43l-119 28z"/>
+              </g>
+              <g stroke="#626773" stroke-width="2"><path d="m169 116 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17"/></g>
+              <g fill="#a9e476"><circle class="server-light" cx="261" cy="110" r="3"/><circle class="server-light" cx="261" cy="170" r="3"/><circle class="server-light" cx="261" cy="230" r="3"/><circle class="server-light" cx="261" cy="290" r="3"/></g>
+              <path d="m286 177 6-2v32l-6 2z" fill="#d7d9df"/>
+            </g>
+            <g fill="#e8ecf5" font-family="monospace" font-size="8" font-weight="700"><text x="183" y="130">HV-01</text><text x="183" y="190">VM-02</text><text x="183" y="250">CT-03</text><text x="183" y="310">AI-04</text></g>
+            
+          </g>
+        </svg>
+      </div>
+      <div class="scroll-cue"><i>↓</i><span>Scroll to see what keeps it all moving</span></div>
+      </div>
+    </section>
     <section class="section wrap intro reveal" id="approach">
       <div class="approach-intro"><div class="index">01 / Process exposure</div><h2>Exposed processes.</h2><p>Operational practices across service delivery, the employee and asset lifecycle, access protection, and recovery.</p></div>
       <div class="practice-board" aria-label="Sixteen process areas with expanded terms">
@@ -482,10 +488,9 @@
       </div>
     </section>
 
-    <section class="security-focus section" id="security" aria-labelledby="security-title"><div class="wrap"><div class="index">03 / Security &amp; compliance</div><div class="security-intro"><h2 id="security-title">Security that works in day-to-day operations.</h2></div><div class="security-cards"><article><span>01 / OPERATE</span><h3>Control the fundamentals</h3><p>Identity and access, endpoint protection, patching, change management, data retention, backup, and recovery.</p></article><article><span>02 / DOCUMENT</span><h3>Make work traceable</h3><p>Clear ownership and operational records help teams understand what changed, what was protected, and what needs follow-up.</p></article><article><span>03 / ALIGN</span><h3>Build on standards</h3><p>Experience in ISO-aligned environments, with exposure to information security and privacy management concepts.</p></article></div><p class="security-note">My experience is strongest in the operational implementation of security practices; formal audit and compliance ownership should be assessed against the scope of each role.</p></div></section>
-      <section class="career" id="career">
+    <section class="career" id="career">
       <div class="wrap">
-        <div class="career-top reveal"><div><div class="index">04 / Career path</div><h2>Hands-on experience. Wider perspective.</h2></div><p>IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p></div>
+        <div class="career-top reveal"><div><div class="index">03 / Career path</div><h2>Hands-on experience. Wider perspective.</h2></div><p>IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p></div>
         <div class="career-list">
           <article class="career-row reveal"><div class="career-date">2025 — 2026</div><div><div class="career-role">IT Infrastructure Manager</div><div class="career-company">Zentara</div><p class="career-copy">Enterprise infrastructure, service reliability, security and technology improvement.</p></div><div class="career-arrow">↗</div></article>
           <article class="career-row reveal"><div class="career-date">2022 — 2024</div><div><div class="career-role">Senior IT Administrator</div><div class="career-company">Glints</div><p class="career-copy">Workplace technology, infrastructure, endpoint management and IT service delivery.</p></div><div class="career-arrow">↗</div></article>
@@ -496,7 +501,7 @@
     </section>
     <section class="stack-section section" id="stack">
       <div class="wrap">
-        <div class="stack-intro reveal"><div><div class="index">05 / Technology environment</div><h2>Platforms behind the day-to-day.</h2></div><p>Selected systems and tools across enterprise infrastructure, workplace technology, security, and service operations.</p></div>
+        <div class="stack-intro reveal"><div><div class="index">04 / Technology environment</div><h2>Platforms behind the day-to-day.</h2></div><p>Selected systems and tools across enterprise infrastructure, workplace technology, security, and service operations.</p></div>
         <div class="stack-grid">
         <article class="stack-card reveal" id="operating-systems">
           <div class="stack-card-head"><span class="stack-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="12" height="10" rx="2"/><rect x="17" y="4" width="12" height="10" rx="2"/><rect x="3" y="16" width="12" height="12" rx="2"/><rect x="17" y="16" width="12" height="12" rx="2"/></svg></span><div><div class="stack-kicker">OS / ENDPOINTS</div><h3>Operating systems</h3></div><span class="stack-count">06</span></div>
@@ -540,91 +545,26 @@
     </section>
     <section class="lab" id="lab">
       <div class="wrap lab-inner">
-        <div class="reveal"><div class="index">06 / A work in progress</div><h2>Learning to bring AI closer to the work.</h2><p class="lab-copy">I’m exploring generative AI while developing skills in agentic AI and AI engineering through self-hosted lab projects. I’m also gaining exposure to the GPU and server infrastructure behind AI.</p><p class="lab-note">A privacy-conscious direction: learning how on-premises AI could support useful experiences for teams across departments.</p><div class="learning-track"><h3>Currently developing skills in</h3><ul><li>Microsoft AI Transformation Leader (AB-731) Professional Certificate</li><li>AI Governance &amp; ISO 42001 Readiness for GRC, Audit, &amp; Legal Specialization</li></ul></div></div>
-        <div class="lab-machine reveal delay">
-          <svg class="mini-pc-art" viewBox="0 0 520 450" role="img" aria-labelledby="mini-pc-title mini-pc-desc" xmlns="http://www.w3.org/2000/svg">
-            <title id="mini-pc-title">Distinctive AI mini PC form factors</title>
-            <desc id="mini-pc-desc">An original vector illustration referencing the low rounded aluminum Apple Mac mini, the vented compact ASUS Ascent GX10, and the taller four-liter MSI PRO MAX EDGE AI+ workstation.</desc>
-            <defs>
-              <linearGradient id="pc-silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1f3f8"/><stop offset=".58" stop-color="#c5ccda"/><stop offset="1" stop-color="#8995a9"/></linearGradient>
-              <linearGradient id="pc-asus" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9eabbc"/><stop offset="1" stop-color="#354155"/></linearGradient>
-              <linearGradient id="pc-msi" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#414c5e"/><stop offset="1" stop-color="#121923"/></linearGradient>
-              <pattern id="asus-vents" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M3.5 1v5" stroke="#d8dee8" stroke-opacity=".72" stroke-width="1.2" stroke-linecap="round"/></pattern>
-              <pattern id="msi-mesh" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a5afbd" fill-opacity=".75"/><circle cx="5.5" cy="5.5" r="1" fill="#a5afbd" fill-opacity=".75"/></pattern>
-              <filter id="pc-shadow" x="-30%" y="-40%" width="170%" height="190%"><feGaussianBlur stdDeviation="12"/></filter>
-            </defs>
-            <circle cx="270" cy="205" r="177" fill="#dce4ff" opacity=".075"/><circle cx="270" cy="205" r="177" fill="none" stroke="#dce4ff" stroke-opacity=".17"/><circle cx="270" cy="205" r="142" fill="none" stroke="#dce4ff" stroke-opacity=".1"/>
-            <ellipse cx="267" cy="348" rx="184" ry="22" fill="#10162e" opacity=".6" filter="url(#pc-shadow)"/>
-            <text x="40" y="37" fill="#e8ecff" font-family="monospace" font-size="10" font-weight="700" letter-spacing="1.4">AI MINI PCS / REAL-WORLD FORMS</text><text x="480" y="37" text-anchor="end" fill="#c7f286" font-family="monospace" font-size="9" font-weight="700" letter-spacing="1.2">LOCAL AI</text><path d="M40 51H480" stroke="#c6d2ff" stroke-opacity=".32"/>
-
-            <g class="mini-pc-msi">
-              <ellipse cx="369" cy="307" rx="78" ry="10" fill="#070b12" opacity=".48"/>
-              <!-- 4 L chassis: upright proportions, softened front corners, inset mesh and front I/O -->
-              <path d="M323 125q0-9 9-12l80-22q8-2 14 4l36 29q5 4 5 11v132q0 8-8 11l-92 28q-8 2-14-3l-30-26z" fill="#171e29" stroke="#78859a" stroke-width="1.5"/>
-              <path d="m323 125 91-25q8-2 14 4l39 30-99 28q-8 2-14-3z" fill="#515d70" stroke="#b1bdce" stroke-width="1.4"/>
-              <path d="m354 159 113-32v126q0 8-8 11l-105 32z" fill="url(#pc-msi)" stroke="#a0adbf" stroke-width="1.6"/>
-              <path d="m368 174 83-24v86l-83 25z" fill="url(#msi-mesh)" stroke="#77859a" stroke-width="1.2"/>
-              <path d="m368 174 83-24v86l-83 25z" fill="none" stroke="#d4dce8" stroke-opacity=".22"/>
-              <path d="m357 272 106-31v18l-105 31z" fill="#202938" stroke="#77859a"/>
-              <rect x="373" y="276" width="13" height="4" rx="1" transform="skewY(-16)" fill="#c0cada"/><rect x="394" y="270" width="13" height="4" rx="1" transform="skewY(-16)" fill="#c0cada"/><rect x="415" y="264" width="13" height="4" rx="1" transform="skewY(-16)" fill="#c0cada"/>
-              <path d="m379 185 53-15m-53 24 53-15m-53 24 53-15m-53 24 53-15m-53 24 53-15m-53 24 53-15" stroke="#9eabbc" stroke-opacity=".4" stroke-width="1"/>
-              <circle class="mini-led led-3" cx="449" cy="244" r="3.4" fill="#c7f286"/>
-              <text x="379" y="168" fill="#f0f3fa" font-family="monospace" font-size="7.5" font-weight="700" letter-spacing=".4">MSI</text>
-              <text x="361" y="298" fill="#f0f3fa" font-family="monospace" font-size="7" font-weight="700" letter-spacing=".25">PRO MAX EDGE AI+</text>
-            </g>
-
-            <g class="mini-pc-asus">
-              <ellipse cx="200" cy="285" rx="96" ry="10" fill="#070b12" opacity=".4"/>
-              <!-- GX10: palm-sized, almost square body with diagonal top, grille and front power key -->
-              <path d="M87 194q0-7 8-10l115-33q7-2 13 1l78 48q6 4 6 11v42q0 7-7 10l-118 34q-7 2-13-2l-76-48q-6-4-6-11z" fill="url(#pc-asus)" stroke="#aeb9ca" stroke-width="1.5"/>
-              <path d="m87 194 123-35q7-2 13 1l84 51-125 36q-7 2-13-2z" fill="#9eabbc" stroke="#dbe1ea" stroke-width="1.4"/>
-              <path d="m95 201 105-30q6-2 11 1l69 42-107 31q-6 2-12-1z" fill="#d5dbe4" opacity=".48"/>
-              <path d="m87 194 84 51v49l-76-48q-8-4-8-12z" fill="#586579" stroke="#a6b2c2" stroke-width="1"/>
-              <path d="m99 204 64 39v38l-64-40z" fill="url(#asus-vents)" opacity=".95"/>
-              <path d="m171 245 125-36v43q0 7-7 10l-118 34z" fill="#3a4659" stroke="#a4b0c0" stroke-width="1.2"/>
-              <path d="m183 254 100-29v25l-100 29z" fill="url(#asus-vents)" opacity=".75"/>
-              <circle cx="111" cy="226" r="6.5" fill="#293449" stroke="#c7f286" stroke-width="1.5"/><circle class="mini-led led-2" cx="111" cy="226" r="2.2" fill="#c7f286"/>
-              <text x="124" y="229" fill="#f6f7fa" font-family="monospace" font-size="8" font-weight="700">ASUS</text><text x="124" y="241" fill="#e3e8f0" font-family="monospace" font-size="6.5" letter-spacing=".35">ASCENT GX10</text>
-              <path d="m177 275 13 4m8-8 13 4m8-8 13 4" stroke="#d5dce6" stroke-opacity=".6" stroke-width="1.4"/>
-            </g>
-
-            <g class="mini-pc-apple">
-              <ellipse cx="149" cy="148" rx="88" ry="9" fill="#070b12" opacity=".3"/>
-              <!-- Mac mini: very low, rounded 5-inch-square aluminum body, recognizable front ports -->
-              <path d="M74 88q0-8 9-11l90-24q8-2 15 2l63 40q6 4 6 11v18q0 8-8 10l-94 26q-8 2-14-2l-61-39q-6-4-6-11z" fill="url(#pc-silver)" stroke="#f5f6fa" stroke-width="1.5"/>
-              <path d="m74 88 94-25q8-2 15 2l68 43-97 27q-8 2-14-2z" fill="#e7eaf0" stroke="#fff" stroke-opacity=".95" stroke-width="1.2"/>
-              <path d="m88 88 78-21q7-2 12 1l51 32-81 23z" fill="#f5f6fa" opacity=".35"/>
-              <path d="m74 103 77 49q6 4 14 2v-21L74 99z" fill="#8d99ad" opacity=".76"/>
-              <rect x="99" y="119" width="14" height="3.2" rx="1.6" transform="rotate(32 99 119)" fill="#43516a"/><rect x="116" y="129" width="14" height="3.2" rx="1.6" transform="rotate(32 116 129)" fill="#43516a"/><circle cx="137" cy="142" r="2.1" fill="#43516a"/>
-              <circle class="mini-led led-1" cx="91" cy="109" r="2.1" fill="#c7f286"/>
-              <text x="162" y="111" fill="#273249" font-family="monospace" font-size="7.5" font-weight="700" letter-spacing=".3">MAC MINI</text>
-            </g>
-
-            <path d="M48 329H472" stroke="#c7f286" stroke-opacity=".5"/><circle cx="48" cy="329" r="2.5" fill="#c7f286"/>
-            <text x="49" y="353" fill="#eef2fb" font-family="monospace" font-size="8" font-weight="700" letter-spacing=".65">APPLE · LOW-PROFILE ALUMINUM DESKTOP</text>
-            <text x="49" y="370" fill="#c5cee6" font-family="monospace" font-size="8" letter-spacing=".4">ASUS · VENTED COMPACT AI DEVELOPER SYSTEM</text>
-            <text x="49" y="387" fill="#eef2fb" font-family="monospace" font-size="8" font-weight="700" letter-spacing=".4">MSI · 4-LITRE EDGE AI WORKSTATION</text>
-            <text x="471" y="420" text-anchor="end" fill="#c7f286" font-family="monospace" font-size="8" font-weight="700" letter-spacing="1">SELF-HOSTED / ON-PREMISES</text>
-          </svg>
-        </div>
+        <div class="reveal"><div class="index">05 / A work in progress</div><h2>Learning to bring AI closer to the work.</h2><p class="lab-copy">I’m exploring generative AI while developing skills in agentic AI and AI engineering through self-hosted lab projects. I’m also gaining exposure to the GPU and server infrastructure behind AI.</p><p class="lab-note">A privacy-conscious direction: learning how on-premises AI could support useful experiences for teams across departments.</p><div class="learning-track"><h3>Currently developing skills in</h3><ul><li>Microsoft AI Transformation Leader (AB-731) Professional Certificate</li><li>AI Governance &amp; ISO 42001 Readiness for GRC, Audit, &amp; Legal Specialization</li></ul></div></div>
+        <div class="lab-machine reveal delay" aria-label="Illustration of a local AI server"><div class="gpu-rack"><div class="gpu-title"><span>Self-hosted AI / lab 01</span><span>Local</span></div><div class="gpu-unit"><span class="fan">GPU</span><strong>Compute server</strong><span class="gpu-leds"><i></i><i></i><i></i></span></div><div class="gpu-unit"><span class="fan">LLM</span><strong>Local models</strong><span class="gpu-leds"><i></i><i></i></span></div><div class="gpu-unit"><span class="fan">API</span><strong>Team access</strong><span class="gpu-leds"><i></i><i></i><i></i></span></div></div></div>
       </div>
     </section>
     <section class="closing wrap" id="contact">
-      <div class="index">07 / Let’s connect</div><p>Open to conversations about infrastructure, operations, security and technology leadership.</p><div class="contact-links"><a class="contact-button" href="https://www.linkedin.com/in/azminasrullah/"><svg class="contact-brand-icon linkedin-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></svg>Connect on LinkedIn <span>↗</span></a><a class="contact-button" href="https://github.com/azminasrullah365" aria-label="View GitHub profile"><svg class="contact-brand-icon github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.235 1.84 1.235 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.119 3.176.769.84 1.233 1.91 1.233 3.221 0 4.61-2.804 5.625-5.475 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub Profile <span>↗</span></a></div>
+      <div class="index">06 / Let’s connect</div><h2>Good technology should make work feel easier.</h2><p>Open to conversations about infrastructure, operations, security and technology leadership.</p><div class="contact-links"><a class="contact-button" href="https://www.linkedin.com/in/azminasrullah/"><svg class="contact-brand-icon linkedin-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></svg>Connect on LinkedIn <span>↗</span></a><a class="contact-button" href="https://github.com/azminasrullah365" aria-label="View GitHub profile"><svg class="contact-brand-icon github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.235 1.84 1.235 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.119 3.176.769.84 1.233 1.91 1.233 3.221 0 4.61-2.804 5.625-5.475 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub Profile <span>↗</span></a></div>
     </section>
   </main>
   <footer class="wrap"><span>© <span id="year"></span> Azmi Nasrullah</span><span>Infrastructure · Operations · Security</span><a href="#top">Back to top ↑</a></footer>
   <script>
     document.getElementById("year").textContent=new Date().getFullYear();
     (()=>{
-      const hero=document.querySelector(".hero"),stage=document.getElementById("hero-stage"),art=document.getElementById("server-art"),reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
+      const hero=document.querySelector(".hero"),stage=document.getElementById("hero-stage"),art=document.getElementById("server-art"),door=document.getElementById("server-door"),reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
       if(stage&&art&&!reduce.matches){
         if(window.matchMedia("(pointer: fine)").matches){
           stage.addEventListener("pointermove",e=>{const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.setProperty("--px",(x*11)+"px");art.style.setProperty("--py",(y*8)+"px");art.style.setProperty("--ry",(x*3)+"deg");art.style.setProperty("--rx",(-y*2)+"deg")});
           stage.addEventListener("pointerleave",()=>["--px","--py","--ry","--rx"].forEach(k=>art.style.setProperty(k,"0")));
         }
         let busy=false;
-        const updateScroll=()=>{if(!hero)return;const r=hero.getBoundingClientRect(),range=Math.max(1,r.height-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/range));hero.style.setProperty("--story-progress",p);hero.style.setProperty("--hero-copy-opacity",Math.max(0,1-p*2.4));hero.style.setProperty("--note-opacity",Math.max(0,1-p*1.4));hero.style.setProperty("--story-offset",(-p*42)+"px");hero.style.setProperty("--stage-scale",1+p*.055);hero.style.setProperty("--note-offset",(-p*22)+"px");hero.style.setProperty("--story-percent",(p*100)+"%");stage.style.setProperty("--open",p)};
+        const updateScroll=()=>{if(!hero)return;const r=hero.getBoundingClientRect(),range=Math.max(1,r.height-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/range));hero.style.setProperty("--story-progress",p);hero.style.setProperty("--hero-copy-opacity",Math.max(0,1-p*2.4));hero.style.setProperty("--note-opacity",Math.max(0,1-p*1.4));hero.style.setProperty("--story-offset",(-p*42)+"px");hero.style.setProperty("--stage-scale",1+p*.055);hero.style.setProperty("--note-offset",(-p*22)+"px");hero.style.setProperty("--story-percent",(p*100)+"%");if(door)door.style.transform="translateX("+(p*78)+"px) rotate("+(-p*2.2)+"deg)";stage.style.setProperty("--open",p)};
         window.addEventListener("scroll",()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{updateScroll();busy=false})},{passive:true});updateScroll();
       }
       const processSection=document.querySelector(".process-section");
