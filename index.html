@@ -322,10 +322,8 @@
     }
 
   
-/* Blend hero artwork into the page instead of showing a hard rectangular edge. */
-.hero-stage{position:relative;isolation:isolate}
-.hero-stage::before{content:"";position:absolute;inset:18% 10% 12%;z-index:-1;border-radius:50%;background:radial-gradient(ellipse,rgba(34,190,211,.14),rgba(18,38,51,.08) 48%,transparent 72%);filter:blur(24px)}
-.hero-illustration{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important;-webkit-mask-image:radial-gradient(ellipse 77% 74% at 50% 52%,#000 52%,rgba(0,0,0,.94) 68%,rgba(0,0,0,.55) 83%,transparent 100%);mask-image:radial-gradient(ellipse 77% 74% at 50% 52%,#000 52%,rgba(0,0,0,.94) 68%,rgba(0,0,0,.55) 83%,transparent 100%)}
+.hero-stage{position:relative;isolation:isolate;background:#0b0d10}
+.hero-illustration{display:block;mix-blend-mode:lighten;border:0!important;border-radius:0!important;box-shadow:none!important;-webkit-mask-image:none!important;mask-image:none!important}
 </style>
 </head>
 <body>
@@ -341,7 +339,7 @@
         <h1 id="hero-title">Leading Secure, Highly Available Infrastructure</h1>
         
         <p class="hero-sub">IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p>
-        <div class="hero-stage"><img class="hero-illustration" src="assets/ai-lab-hero.jpg?v=2" alt="Two stacked AI mini PCs beside an Ubuntu laptop with a local AI chat interface, set against subtle server rack silhouettes."></div>
+        <div class="hero-stage"><img class="hero-illustration" src="assets/ai-lab-hero-v2.jpg?v=1" alt="Two stacked AI mini PCs beside an Ubuntu laptop with a local AI chat interface, set against subtle server rack silhouettes."></div>
         <div class="scroll-cue"><i>↓</i><span>Scroll to see what keeps it all moving</span></div>
       </div>
     </section>
