@@ -290,6 +290,37 @@
   
     .process-heading p,.career-top p,.stack-intro p{text-align:right;justify-self:end}
     @media(max-width:760px){.process-heading p,.career-top p,.stack-intro p{justify-self:stretch}}
+  
+    /* Approved static hero design */
+    .hero{min-height:auto!important;display:block;padding:0!important}
+    .hero-pin{position:relative!important;top:auto!important;height:auto!important;min-height:100svh;justify-content:flex-start!important;padding:clamp(110px,14vh,148px) 24px 30px!important}
+    .hero-overline,.hero h1,.hero-role,.hero-sub,.scroll-cue{opacity:1!important;transform:none!important;transition:none!important}
+    .hero h1{font-size:clamp(2.65rem,5.6vw,5rem);line-height:1;letter-spacing:-.055em;max-width:1100px;margin:20px auto 13px}
+    .hero-role{max-width:980px;margin:0 auto 14px;color:#d8deea;font-size:clamp(.94rem,1.45vw,1.16rem);font-weight:680;line-height:1.45}
+    .hero-sub{max-width:1020px;margin:0 auto;color:var(--muted);font-size:clamp(.86rem,1.05vw,1rem);line-height:1.55}
+    .hero-stage{width:min(1050px,100%);height:auto;margin:12px auto 0;perspective:none;transform:none!important;transition:none!important}
+    .hero-illustration{display:block;position:relative;width:100%;height:auto;max-height:min(48svh,590px);object-fit:contain;margin:0 auto;transform:none!important;transition:none!important}
+    .scroll-cue{position:static;justify-content:center;margin:3px 0 0;color:#a0a7b4}
+    @media(max-width:760px){
+      .hero-pin{min-height:100svh;padding:86px 18px 54px!important}
+      .hero h1{font-size:clamp(2.35rem,9vw,4.1rem);max-width:630px;margin:17px auto 12px}
+      .hero-role{font-size:.91rem;max-width:540px}
+      .hero-sub{font-size:.85rem;max-width:560px;line-height:1.52}
+      .hero-stage{width:min(650px,100%);margin-top:10px}
+      .hero-illustration{max-height:36svh}
+      .scroll-cue{font-size:.54rem;gap:7px}
+      .scroll-cue:after{width:32px}
+    }
+    @media(max-height:700px) and (min-width:761px){
+      .hero-pin{padding-top:90px!important;padding-bottom:24px!important}
+      .hero h1{font-size:clamp(2.5rem,4.6vw,4rem);margin:12px auto 8px}
+      .hero-role{margin-bottom:8px}
+      .hero-sub{font-size:.84rem;line-height:1.4}
+      .hero-stage{width:min(800px,100%);margin-top:5px}
+      .hero-illustration{max-height:38svh}
+      .scroll-cue{font-size:.55rem}
+    }
+
   </style>
 </head>
 <body>
@@ -301,39 +332,12 @@
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-pin">
-      <div class="hero-overline"><i class="live-dot"></i> IT Infrastructure &amp; Operations Manager | Information &amp; Cybersecurity Analyst</div>
-      <h1 id="hero-title">I lead infrastructure.<span>So work keeps moving.</span></h1>
-      <p class="hero-sub"><strong>11+ years hands-on.</strong> Secure, available, multiplatform infrastructure and the operations behind it.</p>
-      <div class="hero-stage" id="hero-stage">
-        <div class="stage-halo"></div><div class="stage-floor"></div>
-        <svg class="server-art" id="server-art" viewBox="0 0 600 470" role="img" aria-labelledby="server-title server-desc" xmlns="http://www.w3.org/2000/svg">
-          <title id="server-title">Azmi's connected infrastructure illustration</title><desc id="server-desc">A clean illustration of a multi-platform enterprise server rack with four active compute systems.</desc>
-          <defs><linearGradient id="cabinet" x1="0" x2="1"><stop stop-color="#4b5360"/><stop offset="1" stop-color="#252a33"/></linearGradient><linearGradient id="racktop" x1="0" x2="1"><stop stop-color="#586273"/><stop offset="1" stop-color="#3b4350"/></linearGradient><filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter></defs>
-          <ellipse cx="300" cy="418" rx="142" ry="21" fill="#68718f" opacity=".17" filter="url(#shadow)"/>
-          <g transform="translate(175 58)">
-            <path d="M38 36 203 0l94 40-166 39z" fill="url(#racktop)" stroke="#7c879a" stroke-width="3"/>
-            <path d="m131 79 166-39v293l-166 43z" fill="#343a45" stroke="#7c879a" stroke-width="3"/>
-            <path d="m38 36 93 43v297l-93-48z" fill="#414957" stroke="#7c879a" stroke-width="3"/>
-            <path d="m53 53 70 32v265l-70-36z" fill="#292e38" stroke="#788294" stroke-width="1.5"/>
-            <path d="m63 67 49 22v47l-49-22zM63 149l49 22v47l-49-22zM63 231l49 22v47l-49-22z" fill="#252b35" stroke="#858a95" stroke-width="1.2"/>
-            <g stroke="#757a85" stroke-width="2"><path d="m73 81 28 13m-28-5 28 13m-28 72 28 13m-28-5 28 13m-28 72 28 13m-28-5 28 13"/></g>
-            <g fill="#a9e476"><circle class="server-light" cx="69" cy="124" r="3"/><circle class="server-light" cx="69" cy="206" r="3"/><circle class="server-light" cx="69" cy="288" r="3"/><circle class="server-light" cx="118" cy="114" r="2.5"/><circle class="server-light" cx="118" cy="196" r="2.5"/><circle class="server-light" cx="118" cy="278" r="2.5"/></g>
-            <g id="server-door" class="server-door">
-              <path d="m131 79 166-39v293l-166 43z" fill="url(#cabinet)" stroke="#7c879a" stroke-width="3"/>
-              <path d="m146 95 136-32v254l-136 35z" fill="#242a33" stroke="#778194" stroke-width="1.4"/>
-              <g fill="#1b2029" stroke="#7e899d" stroke-width="1.2">
-                <path d="m155 107 119-28v43l-119 28z"/><path d="m155 167 119-28v43l-119 28z"/><path d="m155 227 119-28v43l-119 28z"/><path d="m155 287 119-28v43l-119 28z"/>
-              </g>
-              <g stroke="#626773" stroke-width="2"><path d="m169 116 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17m-72 77 54-13m-54 20 72-17"/></g>
-              <g fill="#a9e476"><circle class="server-light" cx="261" cy="110" r="3"/><circle class="server-light" cx="261" cy="170" r="3"/><circle class="server-light" cx="261" cy="230" r="3"/><circle class="server-light" cx="261" cy="290" r="3"/></g>
-              <path d="m286 177 6-2v32l-6 2z" fill="#d7d9df"/>
-            </g>
-            <g fill="#e8ecf5" font-family="monospace" font-size="8" font-weight="700"><text x="183" y="130">HV-01</text><text x="183" y="190">VM-02</text><text x="183" y="250">CT-03</text><text x="183" y="310">AI-04</text></g>
-            
-          </g>
-        </svg>
-      </div>
-      <div class="scroll-cue"><i>↓</i><span>Scroll to see what keeps it all moving</span></div>
+        <div class="hero-overline"><i class="live-dot"></i> IT Infrastructure · Operations · Security</div>
+        <h1 id="hero-title">Leading Secure, Highly Available Infrastructure</h1>
+        <p class="hero-role">IT Infrastructure &amp; Operations Manager | Information &amp; Cybersecurity Analyst</p>
+        <p class="hero-sub">IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p>
+        <div class="hero-stage"><img class="hero-illustration" src="assets/ai-lab-hero.jpg" alt="Two stacked AI mini PCs beside an Ubuntu laptop with a local AI chat interface, set against subtle server rack silhouettes."></div>
+        <div class="scroll-cue"><i>↓</i><span>Scroll to see what keeps it all moving</span></div>
       </div>
     </section>
         <section class="process-section" id="processes">
