@@ -316,6 +316,11 @@
     @media(max-width:760px){.security-intro{grid-template-columns:1fr;gap:1.2rem}.security-cards{grid-template-columns:1fr}.security-cards article,.security-cards article:first-child{padding:1.2rem 0;border-right:0;border-bottom:1px solid #353943}.security-cards article:last-child{border-bottom:0}}
 
     @media(min-width:761px){.hero h1{font-size:clamp(3rem,5vw,5.3rem);max-width:900px;margin:20px auto 12px}}
+
+    .hero-stage{width:min(1120px,100%);height:clamp(300px,36vw,410px);margin:8px auto 0}
+    .server-art{width:min(1120px,100%);max-width:none}
+    @media(max-width:760px){.hero-stage{height:clamp(220px,58vw,330px);width:100%;overflow:hidden}.server-art{width:155%;max-width:none}}
+    @media(prefers-reduced-motion:reduce){.server-light{animation:none!important}}
 </style>
 </head>
 <body>
@@ -332,60 +337,102 @@
       <h1 id="hero-title">Secure operations.<span>Clear, accountable controls.</span></h1>
       <p class="hero-sub"><strong>11+ years in IT infrastructure and operations.</strong> Bringing practical security into resilient, well-managed enterprise environments.</p>
       <div class="hero-stage" id="hero-stage">
-        <div class="stage-floor"></div>
-        <svg class="server-art" id="server-art" viewBox="0 0 600 470" role="img" aria-labelledby="server-title server-desc" xmlns="http://www.w3.org/2000/svg">
-          <title id="server-title">Enterprise network and server rack</title>
-          <desc id="server-desc">A detailed open rack with router, firewall, network switches, patch panels and cables, servers, power distribution, and UPS equipment.</desc>
+        
+        <svg class="server-art" id="server-art" viewBox="0 0 1120 430" role="img" aria-labelledby="server-title server-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="server-title">Infrastructure skyline of network and compute equipment</title>
+          <desc id="server-desc">A panoramic vector composition of network racks, server cabinets, stacked mini PCs, GPU compute systems, switches, and patch panels.</desc>
           <defs>
-            <linearGradient id="rack-frame" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8993a4"/><stop offset=".18" stop-color="#343c49"/><stop offset=".82" stop-color="#252c37"/><stop offset="1" stop-color="#8b96a8"/></linearGradient>
-            <linearGradient id="rack-device" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#414b5b"/><stop offset="1" stop-color="#1b222c"/></linearGradient>
-            <linearGradient id="rack-top" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#707b8d"/><stop offset="1" stop-color="#313946"/></linearGradient>
-            <filter id="rack-shadow" x="-25%" y="-30%" width="150%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
-            <pattern id="rack-vents" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M2 1v6M6 1v6" stroke="#8994a4" stroke-opacity=".65" stroke-width="1"/></pattern>
+            <linearGradient id="rack-case" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#626d80"/><stop offset=".48" stop-color="#333c4b"/><stop offset="1" stop-color="#1c232e"/></linearGradient>
+            <linearGradient id="rack-metal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#bdc7d8"/><stop offset=".17" stop-color="#566174"/><stop offset=".84" stop-color="#293240"/><stop offset="1" stop-color="#aeb9ca"/></linearGradient>
+            <linearGradient id="mini-case" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7f8ba0"/><stop offset="1" stop-color="#303949"/></linearGradient>
+            <filter id="equipment-shadow" x="-15%" y="-20%" width="130%" height="150%"><feGaussianBlur stdDeviation="8"/></filter>
+            <pattern id="vent-lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M2 1v6M6 1v6" stroke="#aab5c7" stroke-opacity=".55" stroke-width="1"/></pattern>
+            <pattern id="mesh-dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.1" fill="#9aa7ba" fill-opacity=".65"/><circle cx="7" cy="7" r="1.1" fill="#9aa7ba" fill-opacity=".65"/></pattern>
           </defs>
-          <ellipse cx="300" cy="430" rx="185" ry="17" fill="#080b11" opacity=".65" filter="url(#rack-shadow)"/>
-          <!-- Cabinet frame -->
-          <path d="M150 54 393 18l74 32-246 42z" fill="url(#rack-top)" stroke="#8d98aa" stroke-width="3"/>
-          <path d="m221 92 246-42v320l-246 48z" fill="#222a35" stroke="#7d899b" stroke-width="4"/>
-          <path d="m150 54 71 38v326l-71-40z" fill="#303946" stroke="#8994a6" stroke-width="4"/>
-          <path d="m160 68 50 27v304l-50-29z" fill="#141a23" stroke="#7b8799" stroke-width="2"/>
-          <path d="m225 99 232-40v307l-232 45z" fill="#111720" stroke="#9aa5b4" stroke-width="2"/>
-          <path d="m169 82 32 18v282l-32-18z" fill="url(#rack-vents)" opacity=".7"/>
-          <!-- Router -->
-          <path d="m239 108 207-36v28l-207 38z" fill="url(#rack-device)" stroke="#778396" stroke-width="2"/>
-          <path d="m250 115 42-8m-42 14 42-8" stroke="#8995a7" stroke-width="2"/>
-          <g fill="#a8e475"><circle class="server-light" cx="427" cy="83" r="3"/><circle class="server-light" cx="416" cy="85" r="3"/></g>
-          <!-- Firewall -->
-          <path d="m239 146 207-38v36l-207 39z" fill="#343b47" stroke="#8390a3" stroke-width="2"/>
-          <path d="m250 154 52-10v16l-52 10z" fill="#151b24" stroke="#778396"/>
-          <g fill="#adb8c8"><circle cx="322" cy="150" r="2"/><circle cx="331" cy="148" r="2"/><circle cx="340" cy="146" r="2"/></g>
-          <g fill="#a8e475"><circle class="server-light" cx="429" cy="126" r="3"/><circle class="server-light" cx="418" cy="128" r="3"/></g>
-          <!-- Switch with dense ports -->
-          <path d="m239 191 207-38v46l-207 39z" fill="url(#rack-device)" stroke="#8995a7" stroke-width="2"/>
-          <g fill="#121820" stroke="#7e8a9d" stroke-width=".8" transform="skewY(-10)">
-            <rect x="264" y="201" width="12" height="8" rx="1"/><rect x="281" y="198" width="12" height="8" rx="1"/><rect x="298" y="195" width="12" height="8" rx="1"/><rect x="315" y="192" width="12" height="8" rx="1"/><rect x="332" y="189" width="12" height="8" rx="1"/><rect x="349" y="186" width="12" height="8" rx="1"/><rect x="366" y="183" width="12" height="8" rx="1"/><rect x="383" y="180" width="12" height="8" rx="1"/><rect x="400" y="177" width="12" height="8" rx="1"/><rect x="417" y="174" width="12" height="8" rx="1"/>
+          <ellipse cx="560" cy="395" rx="490" ry="15" fill="#080b11" opacity=".62" filter="url(#equipment-shadow)"/>
+          <path d="M30 395H1090" stroke="#68758a" stroke-opacity=".46" stroke-width="1.5"/>
+          <!-- Left: network cabinet with patching, switching and server appliances -->
+          <g>
+            <path d="m68 126 25-13h150l-24 13z" fill="#748197" stroke="#aeb9ca" stroke-width="2"/>
+            <path d="M68 126h151v264H68z" fill="url(#rack-case)" stroke="#aeb9ca" stroke-width="3"/>
+            <path d="m219 126 24-13v263l-24 14z" fill="#242c38" stroke="#8996aa" stroke-width="2"/>
+            <path d="M79 139h128v240H79z" fill="#111821" stroke="#6f7d91" stroke-width="2"/>
+            <path d="M84 147h9v221h-9zM194 147h9v221h-9z" fill="url(#vent-lines)"/>
+            <g fill="url(#rack-case)" stroke="#758399" stroke-width="1.4">
+              <path d="m96 155 92-7v34l-92 7z"/><path d="m96 197 92-7v32l-92 7z"/>
+              <path d="m96 238 92-7v29l-92 7z"/><path d="m96 275 92-7v33l-92 7z"/>
+              <path d="m96 317 92-7v38l-92 7z"/>
+            </g>
+            <g fill="#111820" stroke="#a1adbe" stroke-width="1">
+              <rect x="105" y="158" width="7" height="5" rx="1"/><rect x="116" y="157" width="7" height="5" rx="1"/><rect x="127" y="156" width="7" height="5" rx="1"/><rect x="138" y="155" width="7" height="5" rx="1"/><rect x="149" y="154" width="7" height="5" rx="1"/><rect x="160" y="153" width="7" height="5" rx="1"/><rect x="171" y="152" width="7" height="5" rx="1"/>
+            </g>
+            <g stroke="#d2a758" stroke-width="2" fill="none"><path d="m109 164v18q0 5 5 5h48"/><path d="m127 163v12q0 4 5 4h42"/><path d="m145 162v8q0 4 5 4h34"/></g>
+            <g fill="#a8e475"><circle class="server-light" cx="180" cy="207" r="3"/><circle class="server-light" cx="180" cy="248" r="3"/><circle class="server-light" cx="180" cy="286" r="3"/></g>
+            <g fill="#121821"><circle cx="114" cy="333" r="9"/><circle cx="138" cy="331" r="9"/><circle cx="162" cy="329" r="9"/></g>
+            <g fill="#647187"><circle cx="114" cy="333" r="4"/><circle cx="138" cy="331" r="4"/><circle cx="162" cy="329" r="4"/></g>
           </g>
-          <g stroke="#d6a64f" stroke-width="2" fill="none"><path d="m271 211 0 20 34 20"/><path d="m288 208 0 29 38 22"/><path d="m305 205 0 38 43 24"/><path d="m322 202 0 47 47 26"/><path d="m339 199 0 56 50 27"/></g>
-          <!-- Patch panel and tidy cable loop -->
-          <path d="m239 247 207-39v37l-207 40z" fill="#252d38" stroke="#8a96a8" stroke-width="2"/>
-          <g fill="#111720" stroke="#9ba5b4" stroke-width=".8"><path d="m257 257 10-2v7l-10 2z"/><path d="m275 254 10-2v7l-10 2z"/><path d="m293 251 10-2v7l-10 2z"/><path d="m311 248 10-2v7l-10 2z"/><path d="m329 245 10-2v7l-10 2z"/><path d="m347 242 10-2v7l-10 2z"/><path d="m365 239 10-2v7l-10 2z"/><path d="m383 236 10-2v7l-10 2z"/></g>
-          <g stroke="#d6ad5d" stroke-width="2" fill="none"><path d="m262 264v28q0 13 12 13h83q10 0 10-10v-45"/><path d="m280 261v24q0 9 10 9h54q8 0 8-8v-40"/><path d="m298 258v18q0 5 7 5h25q6 0 6-6v-31"/></g>
-          <!-- Compute nodes -->
-          <path d="m239 291 207-39v48l-207 41z" fill="#303845" stroke="#8995a7" stroke-width="2"/>
-          <path d="m251 299 181-34v29l-181 36z" fill="#171e27" stroke="#667387"/>
-          <g fill="#202833" stroke="#657185"><rect x="260" y="302" width="68" height="14" rx="2" transform="skewY(-10)"/><rect x="337" y="287" width="82" height="14" rx="2" transform="skewY(-10)"/></g>
-          <g fill="#a8e475"><circle class="server-light" cx="415" cy="279" r="3"/><circle class="server-light" cx="405" cy="281" r="2"/></g>
-          <path d="m239 347 207-40v39l-207 42z" fill="#1b222c" stroke="#8995a7" stroke-width="2"/>
-          <path d="m252 355 180-35v22l-180 36z" fill="url(#rack-vents)"/>
-          <!-- UPS -->
-          <path d="m239 394 207-40v31l-207 43z" fill="url(#rack-device)" stroke="#919daf" stroke-width="2"/>
-          <path d="m259 401 40-8v14l-40 8z" fill="#0b1118" stroke="#657185"/>
-          <rect x="266" y="403" width="12" height="5" rx="1" fill="#a8e475"/>
-          <g fill="#161c25" stroke="#758195"><circle cx="339" cy="394" r="9"/><circle cx="364" cy="389" r="9"/><circle cx="389" cy="384" r="9"/></g>
-          <g fill="#526073"><circle cx="339" cy="394" r="4"/><circle cx="364" cy="389" r="4"/><circle cx="389" cy="384" r="4"/></g>
-          <!-- Rack feet and side details -->
-          <path d="m146 418 15 3v14l-15-3zM449 414l18-4v15l-18 4z" fill="#9aa5b6" stroke="#d6dce5"/>
-          <path d="m218 421 12 5v14l-12-5zM455 376l9-2v12l-9 2z" fill="#697589"/>
+          <!-- Center-left: tall server cabinet with stacked compute trays -->
+          <g>
+            <path d="m286 76 24-15h160l-24 15z" fill="#768297" stroke="#b2bdce" stroke-width="2"/>
+            <path d="M286 76h160v314H286z" fill="url(#rack-metal)" stroke="#b4bfce" stroke-width="3"/>
+            <path d="m446 76 24-15v314l-24 15z" fill="#242c37" stroke="#8b97a9" stroke-width="2"/>
+            <path d="M299 89h135v287H299z" fill="#111821" stroke="#8490a2" stroke-width="2"/>
+            <path d="M304 96h9v271h-9zM420 96h9v271h-9z" fill="url(#vent-lines)"/>
+            <g fill="url(#rack-case)" stroke="#78859a" stroke-width="1.5">
+              <path d="m317 101 95-8v43l-95 8z"/><path d="m317 153 95-8v43l-95 8z"/>
+              <path d="m317 205 95-8v43l-95 8z"/><path d="m317 257 95-8v43l-95 8z"/>
+              <path d="m317 309 95-8v43l-95 8z"/>
+            </g>
+            <g stroke="#8793a5" stroke-width="2"><path d="m330 112 34-3m-34 9 49-4m-49 47 34-3m-34 9 49-4m-49 47 34-3m-34 9 49-4m-49 47 34-3m-34 9 49-4m-49 47 34-3m-34 9 49-4"/></g>
+            <g fill="#a8e475"><circle class="server-light" cx="399" cy="118" r="3"/><circle class="server-light" cx="399" cy="170" r="3"/><circle class="server-light" cx="399" cy="222" r="3"/><circle class="server-light" cx="399" cy="274" r="3"/><circle class="server-light" cx="399" cy="326" r="3"/></g>
+          </g>
+          <!-- Center: low-profile mini PC stack with chamfered cases, vents and front I/O -->
+          <g>
+            <path d="m496 260 18-11h181l-18 11z" fill="#9aa6b9" stroke="#c5cedb" stroke-width="1.5"/>
+            <path d="M496 260h181v30H496z" fill="url(#mini-case)" stroke="#aeb9ca" stroke-width="2"/>
+            <path d="m677 260 18-11v29l-18 12z" fill="#222a35" stroke="#8d99aa" stroke-width="1.5"/>
+            <path d="M515 267h88v15h-88z" fill="url(#vent-lines)" opacity=".8"/><g fill="#a8e475"><circle class="server-light" cx="653" cy="276" r="3"/></g>
+            <g fill="#111820"><rect x="615" y="272" width="11" height="4" rx="1"/><rect x="632" y="272" width="11" height="4" rx="1"/></g>
+            <path d="m482 302 19-12h196l-19 12z" fill="#8f9bb0" stroke="#bcc6d5" stroke-width="1.5"/>
+            <path d="M482 302h196v32H482z" fill="url(#mini-case)" stroke="#a5b0c1" stroke-width="2"/>
+            <path d="m678 302 19-12v31l-19 13z" fill="#202833" stroke="#8995a8" stroke-width="1.5"/>
+            <path d="M503 308h105v18H503z" fill="url(#vent-lines)" opacity=".82"/><g fill="#a8e475"><circle class="server-light" cx="654" cy="318" r="3"/></g>
+            <g fill="#101720"><rect x="619" y="313" width="12" height="5" rx="1"/><rect x="637" y="313" width="12" height="5" rx="1"/></g>
+            <path d="m500 346 19-12h180l-19 12z" fill="#8e9aad" stroke="#bbc5d4" stroke-width="1.5"/>
+            <path d="M500 346h180v32H500z" fill="url(#mini-case)" stroke="#a4afbf" stroke-width="2"/>
+            <path d="m680 346 19-12v31l-19 13z" fill="#202833" stroke="#8995a8" stroke-width="1.5"/>
+            <path d="M520 352h99v18h-99z" fill="url(#vent-lines)" opacity=".82"/><circle class="server-light" cx="655" cy="362" r="3" fill="#a8e475"/>
+          </g>
+          <!-- Center-right: GPU compute nodes with large cooling fans -->
+          <g>
+            <path d="m728 163 22-13h166l-22 13z" fill="#7d899c" stroke="#aeb9ca" stroke-width="2"/>
+            <path d="M728 163h166v227H728z" fill="url(#rack-case)" stroke="#aeb9ca" stroke-width="3"/>
+            <path d="m894 163 22-13v226l-22 14z" fill="#202833" stroke="#8995a8" stroke-width="2"/>
+            <g fill="#111821" stroke="#8390a4" stroke-width="1.5">
+              <path d="m742 177 138-7v58l-138 8z"/><path d="m742 244 138-7v58l-138 8z"/><path d="m742 311 138-7v58l-138 8z"/>
+            </g>
+            <g fill="#1c2530" stroke="#9ba8ba" stroke-width="1.5">
+              <circle cx="774" cy="203" r="21"/><circle cx="831" cy="200" r="21"/>
+              <circle cx="774" cy="270" r="21"/><circle cx="831" cy="267" r="21"/>
+              <circle cx="774" cy="337" r="21"/><circle cx="831" cy="334" r="21"/>
+            </g>
+            <g fill="none" stroke="#738197" stroke-width="1.6">
+              <circle cx="774" cy="203" r="8"/><circle cx="831" cy="200" r="8"/><circle cx="774" cy="270" r="8"/><circle cx="831" cy="267" r="8"/><circle cx="774" cy="337" r="8"/><circle cx="831" cy="334" r="8"/>
+              <path d="m774 182v42m-21-21h42m15-24v42m-21-21h42m-57 45v42m-21-21h42m15-24v42m-21-21h42m-57 45v42m-21-21h42m15-24v42m-21-21h42"/>
+            </g>
+            <g fill="#a8e475"><circle class="server-light" cx="864" cy="190" r="3"/><circle class="server-light" cx="864" cy="257" r="3"/><circle class="server-light" cx="864" cy="324" r="3"/></g>
+          </g>
+          <!-- Right: compact network rack, switches and patch leads -->
+          <g>
+            <path d="m951 126 20-12h104l-20 12z" fill="#748197" stroke="#aeb9ca" stroke-width="2"/>
+            <path d="M951 126h104v264H951z" fill="url(#rack-case)" stroke="#aeb9ca" stroke-width="3"/>
+            <path d="m1055 126 20-12v263l-20 13z" fill="#242c38" stroke="#8996aa" stroke-width="2"/>
+            <path d="M960 138h87v242h-87z" fill="#111821" stroke="#6f7d91" stroke-width="2"/>
+            <g fill="url(#rack-case)" stroke="#758399" stroke-width="1.2"><path d="m968 151 70-6v40l-70 6z"/><path d="m968 201 70-6v42l-70 7z"/><path d="m968 253 70-6v42l-70 7z"/><path d="m968 305 70-6v43l-70 7z"/></g>
+            <g fill="#111820" stroke="#a1adbe" stroke-width=".7"><rect x="977" y="158" width="6" height="5" rx="1"/><rect x="987" y="157" width="6" height="5" rx="1"/><rect x="997" y="156" width="6" height="5" rx="1"/><rect x="1007" y="155" width="6" height="5" rx="1"/><rect x="1017" y="154" width="6" height="5" rx="1"/><rect x="1027" y="153" width="6" height="5" rx="1"/></g>
+            <g stroke="#d1a354" stroke-width="1.8" fill="none"><path d="m981 164v17q0 5 5 5h23"/><path d="m999 163v11q0 4 5 4h20"/><path d="m1017 162v6q0 4 5 4h17"/></g>
+            <g fill="#a8e475"><circle class="server-light" cx="1030" cy="216" r="3"/><circle class="server-light" cx="1030" cy="268" r="3"/><circle class="server-light" cx="1030" cy="320" r="3"/></g>
+          </g>
         </svg>
       </div>
       <div class="scroll-cue"><i>↓</i><span>Scroll to see what keeps it all moving</span></div>
@@ -677,14 +724,14 @@
   <script>
     document.getElementById("year").textContent=new Date().getFullYear();
     (()=>{
-      const hero=document.querySelector(".hero"),stage=document.getElementById("hero-stage"),art=document.getElementById("server-art"),door=document.getElementById("server-door"),reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
+      const hero=document.querySelector(".hero"),stage=document.getElementById("hero-stage"),art=document.getElementById("server-art"),reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
       if(stage&&art&&!reduce.matches){
         if(window.matchMedia("(pointer: fine)").matches){
           stage.addEventListener("pointermove",e=>{const r=stage.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;art.style.setProperty("--px",(x*11)+"px");art.style.setProperty("--py",(y*8)+"px");art.style.setProperty("--ry",(x*3)+"deg");art.style.setProperty("--rx",(-y*2)+"deg")});
           stage.addEventListener("pointerleave",()=>["--px","--py","--ry","--rx"].forEach(k=>art.style.setProperty(k,"0")));
         }
         let busy=false;
-        const updateScroll=()=>{if(!hero)return;const r=hero.getBoundingClientRect(),range=Math.max(1,r.height-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/range));hero.style.setProperty("--story-progress",p);hero.style.setProperty("--hero-copy-opacity",Math.max(0,1-p*2.4));hero.style.setProperty("--note-opacity",Math.max(0,1-p*1.4));hero.style.setProperty("--story-offset",(-p*42)+"px");hero.style.setProperty("--stage-scale",1+p*.055);hero.style.setProperty("--note-offset",(-p*22)+"px");hero.style.setProperty("--story-percent",(p*100)+"%");if(door)door.style.transform="translateX("+(p*78)+"px) rotate("+(-p*2.2)+"deg)";stage.style.setProperty("--open",p)};
+        const updateScroll=()=>{if(!hero)return;const r=hero.getBoundingClientRect(),range=Math.max(1,r.height-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/range));hero.style.setProperty("--story-progress",p);hero.style.setProperty("--hero-copy-opacity",Math.max(0,1-p*2.4));hero.style.setProperty("--note-opacity",Math.max(0,1-p*1.4));hero.style.setProperty("--story-offset",(-p*42)+"px");hero.style.setProperty("--stage-scale",1+p*.055);hero.style.setProperty("--note-offset",(-p*22)+"px");hero.style.setProperty("--story-percent",(p*100)+"%");stage.style.setProperty("--open",p)};
         window.addEventListener("scroll",()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{updateScroll();busy=false})},{passive:true});updateScroll();
       }
       const processSection=document.querySelector(".process-section");
