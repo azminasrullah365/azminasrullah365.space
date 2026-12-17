@@ -303,12 +303,23 @@
     @keyframes mini-led-pulse{0%,100%{opacity:.45}50%{opacity:1}}
     @media(max-width:760px){.lab-machine{max-width:500px}}
     @media(prefers-reduced-motion:reduce){.mini-pc-art,.mini-pc-art .mini-pc-asus,.mini-pc-art .mini-pc-msi,.mini-pc-art .mini-led{animation:none!important}}
-  </style>
+  
+    .security-focus{padding-block:clamp(4rem,8vw,8rem);background:#111318}
+    .security-intro{display:grid;grid-template-columns:1fr .78fr;gap:3rem;align-items:end;margin:1.5rem 0 2.5rem}
+    .security-intro h2{font-size:clamp(2.4rem,5vw,4.5rem);line-height:.98;letter-spacing:-.055em;max-width:12ch;margin:0}
+    .security-intro p{font-size:1.08rem;line-height:1.65;color:#aeb4c0;max-width:38rem;margin:0}
+    .security-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #353943;border-bottom:1px solid #353943}
+    .security-cards article{padding:1.5rem;border-right:1px solid #353943}.security-cards article:first-child{padding-left:0}.security-cards article:last-child{border:0}
+    .security-cards article span,.security-note{font-family:monospace;font-size:.7rem;letter-spacing:.08em;color:#91a7ff}
+    .security-cards h3{font-size:1.2rem;margin:1.25rem 0 .6rem}.security-cards p{color:#adb3bf;line-height:1.6;margin:0}
+    .security-note{margin:1.5rem 0 0;color:#adb3bf;line-height:1.6;letter-spacing:0;font-family:inherit}
+    @media(max-width:760px){.security-intro{grid-template-columns:1fr;gap:1.2rem}.security-cards{grid-template-columns:1fr}.security-cards article,.security-cards article:first-child{padding:1.2rem 0;border-right:0;border-bottom:1px solid #353943}.security-cards article:last-child{border-bottom:0}}
+</style>
 </head>
 <body>
   <header class="header">
     <a class="brand" href="#top" aria-label="Azmi Nasrullah, home"><span class="brand-icon">AN</span><span>Azmi Nasrullah</span></a>
-    <nav class="mainnav" aria-label="Main navigation"><a href="#approach">Approach</a><a href="#career">Career</a><a href="#stack">Stack</a><a href="#lab">AI Lab</a><a href="#contact">Contact</a></nav>
+    <nav class="mainnav" aria-label="Main navigation"><a href="#approach">Approach</a><a href="#security">Security</a><a href="#career">Career</a><a href="#stack">Stack</a><a href="#lab">AI Lab</a><a href="#contact">Contact</a></nav>
     <div class="avatar-float" role="img" aria-label="Illustrated portrait of Azmi Nasrullah"><img src="assets/azmi-avatar.webp" alt="" width="256" height="256" fetchpriority="high"></div>
 
   </header>
@@ -316,8 +327,8 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-pin">
       <div class="hero-overline"><i class="live-dot"></i> IT Infrastructure &amp; Operations Manager · Indonesia</div>
-      <h1 id="hero-title">I lead infrastructure.<span>So work keeps moving.</span></h1>
-      <p class="hero-sub"><strong>11+ years hands-on.</strong> Secure, available, multiplatform infrastructure and the operations behind it.</p>
+      <h1 id="hero-title">Secure operations.<span>Clear, accountable controls.</span></h1>
+      <p class="hero-sub"><strong>11+ years in IT infrastructure and operations.</strong> Bringing practical security into resilient, well-managed enterprise environments.</p>
       <div class="hero-stage" id="hero-stage">
         <div class="stage-halo"></div><div class="stage-floor"></div>
         <svg class="server-art" id="server-art" viewBox="0 0 600 470" role="img" aria-labelledby="server-title server-desc" xmlns="http://www.w3.org/2000/svg">
@@ -501,9 +512,10 @@
       </div>
     </section>
 
-    <section class="career" id="career">
+    <section class="security-focus section" id="security" aria-labelledby="security-title"><div class="wrap"><div class="index">03 / Security &amp; compliance</div><div class="security-intro"><h2 id="security-title">Security that works in day-to-day operations.</h2><p>My foundation is hands-on IT operations. I bring a control-minded approach to the systems, changes, and user lifecycles that security depends on.</p></div><div class="security-cards"><article><span>01 / OPERATE</span><h3>Control the fundamentals</h3><p>Identity and access, endpoint protection, patching, change management, data retention, backup, and recovery.</p></article><article><span>02 / DOCUMENT</span><h3>Make work traceable</h3><p>Clear ownership and operational records help teams understand what changed, what was protected, and what needs follow-up.</p></article><article><span>03 / ALIGN</span><h3>Build on standards</h3><p>Experience in ISO-aligned environments, with exposure to information security and privacy management concepts.</p></article></div><p class="security-note">My experience is strongest in the operational implementation of security practices; formal audit and compliance ownership should be assessed against the scope of each role.</p></div></section>
+      <section class="career" id="career">
       <div class="wrap">
-        <div class="career-top reveal"><div><div class="index">03 / Career path</div><h2>Hands-on experience. Wider perspective.</h2></div><p>IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p></div>
+        <div class="career-top reveal"><div><div class="index">04 / Career path</div><h2>Hands-on experience. Wider perspective.</h2></div><p>IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p></div>
         <div class="career-list">
           <article class="career-row reveal"><div class="career-date">2025 — 2026</div><div><div class="career-role">IT Infrastructure Manager</div><div class="career-company">Zentara</div><p class="career-copy">Enterprise infrastructure, service reliability, security and technology improvement.</p></div><div class="career-arrow">↗</div></article>
           <article class="career-row reveal"><div class="career-date">2022 — 2024</div><div><div class="career-role">Senior IT Administrator</div><div class="career-company">Glints</div><p class="career-copy">Workplace technology, infrastructure, endpoint management and IT service delivery.</p></div><div class="career-arrow">↗</div></article>
@@ -514,7 +526,7 @@
     </section>
     <section class="stack-section section" id="stack">
       <div class="wrap">
-        <div class="stack-intro reveal"><div><div class="index">04 / Technology environment</div><h2>Platforms behind the day-to-day.</h2></div><p>Selected systems and tools across enterprise infrastructure, workplace technology, security, and service operations.</p></div>
+        <div class="stack-intro reveal"><div><div class="index">05 / Technology environment</div><h2>Platforms behind the day-to-day.</h2></div><p>Selected systems and tools across enterprise infrastructure, workplace technology, security, and service operations.</p></div>
         <div class="stack-grid">
         <article class="stack-card reveal" id="operating-systems">
           <div class="stack-card-head"><span class="stack-icon"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="12" height="10" rx="2"/><rect x="17" y="4" width="12" height="10" rx="2"/><rect x="3" y="16" width="12" height="12" rx="2"/><rect x="17" y="16" width="12" height="12" rx="2"/></svg></span><div><div class="stack-kicker">OS / ENDPOINTS</div><h3>Operating systems</h3></div><span class="stack-count">06</span></div>
@@ -558,7 +570,7 @@
     </section>
     <section class="lab" id="lab">
       <div class="wrap lab-inner">
-        <div class="reveal"><div class="index">05 / A work in progress</div><h2>Learning to bring AI closer to the work.</h2><p class="lab-copy">I’m exploring generative AI while developing skills in agentic AI and AI engineering through self-hosted lab projects. I’m also gaining exposure to the GPU and server infrastructure behind AI.</p><p class="lab-note">A privacy-conscious direction: learning how on-premises AI could support useful experiences for teams across departments.</p><div class="learning-track"><h3>Currently developing skills in</h3><ul><li>Microsoft AI Transformation Leader (AB-731) Professional Certificate</li><li>AI Governance &amp; ISO 42001 Readiness for GRC, Audit, &amp; Legal Specialization</li></ul></div></div>
+        <div class="reveal"><div class="index">06 / A work in progress</div><h2>Learning to bring AI closer to the work.</h2><p class="lab-copy">I’m exploring generative AI while developing skills in agentic AI and AI engineering through self-hosted lab projects. I’m also gaining exposure to the GPU and server infrastructure behind AI.</p><p class="lab-note">A privacy-conscious direction: learning how on-premises AI could support useful experiences for teams across departments.</p><div class="learning-track"><h3>Currently developing skills in</h3><ul><li>Microsoft AI Transformation Leader (AB-731) Professional Certificate</li><li>AI Governance &amp; ISO 42001 Readiness for GRC, Audit, &amp; Legal Specialization</li></ul></div></div>
         <div class="lab-machine reveal delay">
           <svg class="mini-pc-art" viewBox="0 0 520 450" role="img" aria-labelledby="mini-pc-title mini-pc-desc" xmlns="http://www.w3.org/2000/svg">
             <title id="mini-pc-title">Distinctive AI mini PC form factors</title>
@@ -628,7 +640,7 @@
       </div>
     </section>
     <section class="closing wrap" id="contact">
-      <div class="index">06 / Let’s connect</div><p>Open to conversations about infrastructure, operations, security and technology leadership.</p><div class="contact-links"><a class="contact-button" href="https://www.linkedin.com/in/azminasrullah/"><svg class="contact-brand-icon linkedin-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></svg>Connect on LinkedIn <span>↗</span></a><a class="contact-button" href="https://github.com/azminasrullah365" aria-label="View GitHub profile"><svg class="contact-brand-icon github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.235 1.84 1.235 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.119 3.176.769.84 1.233 1.91 1.233 3.221 0 4.61-2.804 5.625-5.475 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub Profile <span>↗</span></a></div>
+      <div class="index">07 / Let’s connect</div><p>Open to conversations about infrastructure, operations, security and technology leadership.</p><div class="contact-links"><a class="contact-button" href="https://www.linkedin.com/in/azminasrullah/"><svg class="contact-brand-icon linkedin-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></svg>Connect on LinkedIn <span>↗</span></a><a class="contact-button" href="https://github.com/azminasrullah365" aria-label="View GitHub profile"><svg class="contact-brand-icon github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.235 1.84 1.235 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.119 3.176.769.84 1.233 1.91 1.233 3.221 0 4.61-2.804 5.625-5.475 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub Profile <span>↗</span></a></div>
     </section>
   </main>
   <footer class="wrap"><span>© <span id="year"></span> Azmi Nasrullah</span><span>Infrastructure · Operations · Security</span><a href="#top">Back to top ↑</a></footer>
