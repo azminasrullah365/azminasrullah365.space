@@ -63,7 +63,7 @@
     /* Dark editorial theme, scroll-led hero and fluid layouts */
     a:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
     body{background:var(--white);color:var(--ink);font-family:var(--sans);font-synthesis:none}
-    .header{position:fixed;z-index:30}
+    .header{position:fixed;z-index:30;opacity:1;transform:translateY(0);visibility:visible;transition:opacity .24s ease,transform .24s ease,visibility 0s;will-change:opacity,transform}.header.is-hidden{opacity:0;transform:translateY(-12px);visibility:hidden;pointer-events:none;transition:opacity .24s ease,transform .24s ease,visibility 0s linear .24s}
     .brand,.hello,.mainnav{background:var(--surface);color:var(--ink);border-color:#d8deec;box-shadow:0 3px 0 #000}
     .brand-icon{background:#f0f3fa;color:#111318}
     .mainnav a:hover{background:#eef1f8;color:#101319}
@@ -530,6 +530,13 @@
           const moveProcessLayers=()=>{const r=processSection.getBoundingClientRect(),span=Math.max(1,r.height-window.innerHeight),p=Math.max(0,Math.min(1,-r.top/span));processSection.style.setProperty("--process-drift",((.5-p)*24)+"px");processBusy=false};
           window.addEventListener("scroll",()=>{if(processBusy)return;processBusy=true;requestAnimationFrame(moveProcessLayers)},{passive:true});moveProcessLayers();
         }
+      }
+      const header=document.querySelector(".header");
+      if(header&&!reduce.matches){
+        let previousY=window.scrollY,headerHidden=previousY>=48,headerBusy=false;
+        const setHeaderHidden=hidden=>{header.classList.toggle("is-hidden",hidden);header.inert=hidden;if(hidden)header.setAttribute("aria-hidden","true");else header.removeAttribute("aria-hidden")};
+        const updateHeader=()=>{const y=window.scrollY,delta=y-previousY;if(y<48)headerHidden=false;else if(delta>4)headerHidden=true;else if(delta<-4)headerHidden=false;setHeaderHidden(headerHidden);previousY=y;headerBusy=false};
+        window.addEventListener("scroll",()=>{if(headerBusy)return;headerBusy=true;requestAnimationFrame(updateHeader)},{passive:true});updateHeader();
       }
       const avatar=document.querySelector(".avatar-float");
       if(avatar&&!reduce.matches){
