@@ -334,22 +334,221 @@
 .hero-sub{max-width:620px;font-size:.82rem;line-height:1.45}
 .scroll-cue{bottom:14px}
 }
+
+/* === Dark-Emerald Glow, Wireframe Sphere & Glassmorphic Enhancements === */
+:root {
+  --emerald: #10b981;
+  --emerald-bright: #34d399;
+  --emerald-glow: rgba(16, 185, 129, 0.22);
+  --emerald-border: rgba(16, 185, 129, 0.28);
+  --glass-bg: rgba(10, 16, 14, 0.62);
+}
+
+.hero-pin {
+  background:
+    radial-gradient(ellipse 65% 50% at 50% 38%, rgba(16, 185, 129, 0.14) 0%, rgba(11, 13, 16, 0) 70%),
+    radial-gradient(ellipse 40% 35% at 22% 72%, rgba(52, 211, 153, 0.08) 0%, rgba(11, 13, 16, 0) 65%),
+    radial-gradient(ellipse 40% 35% at 80% 65%, rgba(16, 185, 129, 0.08) 0%, rgba(11, 13, 16, 0) 65%),
+    #070a09 !important;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 3D Canvas wireframe network sphere behind hero content */
+#hero-network-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.72;
+}
+
+/* Glassmorphic hero copy panel so text stays crisp over sphere + hero image */
+.hero-glass-panel {
+  position: relative;
+  z-index: 3;
+  max-width: 1020px;
+  width: min(1020px, 100%);
+  margin: 0 auto;
+  padding: clamp(24px, 3.2vw, 38px) clamp(20px, 3.5vw, 44px);
+  border-radius: 22px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--emerald-border);
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.45),
+    0 0 40px rgba(16, 185, 129, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.hero-overline {
+  color: var(--emerald-bright) !important;
+  justify-content: center;
+}
+
+.live-dot {
+  background: var(--emerald-bright) !important;
+  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.22), 0 0 12px var(--emerald-bright) !important;
+  animation: livePulse 2.4s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% { box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.18), 0 0 8px var(--emerald-bright); }
+  50% { box-shadow: 0 0 0 8px rgba(52, 211, 153, 0.06), 0 0 16px var(--emerald-bright); }
+}
+
+.hero h1 {
+  margin-top: 16px !important;
+  margin-bottom: 10px !important;
+}
+
+.hero-typing-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  min-height: 1.5em;
+  margin: 0 auto 14px;
+  font-family: var(--mono);
+  font-size: clamp(0.95rem, 1.5vw, 1.25rem);
+  font-weight: 600;
+  color: var(--emerald-bright);
+  letter-spacing: 0.01em;
+}
+
+.typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.15em;
+  background: var(--emerald-bright);
+  margin-left: 2px;
+  animation: cursorBlink 0.9s steps(2, start) infinite;
+}
+
+@keyframes cursorBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+.hero-stage {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  transform: none !important;
+  z-index: 0 !important;
+  background: transparent !important;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.hero-illustration {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%) !important;
+  width: min(1400px, 118%) !important;
+  height: 100% !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center 72% !important;
+  mix-blend-mode: screen !important;
+  opacity: 0.34 !important;
+  filter: saturate(0.85) contrast(1.08) hue-rotate(-8deg) brightness(0.92);
+  -webkit-mask-image:
+    radial-gradient(ellipse 74% 68% at 50% 62%, #000 32%, transparent 86%),
+    linear-gradient(to top, transparent 0%, #000 22%, #000 72%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(ellipse 74% 68% at 50% 62%, #000 32%, transparent 86%),
+    linear-gradient(to top, transparent 0%, #000 22%, #000 72%, transparent 100%);
+  mask-composite: intersect;
+}
+
+/* Soft emerald atmospheric veil so the image feels embedded inside the dark UI */
+.hero-stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 50% 45%, rgba(16, 185, 129, 0.16) 0%, transparent 72%),
+    linear-gradient(to bottom, #070a09 0%, rgba(7, 10, 9, 0.25) 28%, rgba(7, 10, 9, 0.45) 75%, #0b0d10 100%);
+  pointer-events: none;
+}
+
+/* Ensure the wireframe canvas sits subtly between the ambient image and the glass card */
+#hero-network-canvas {
+  z-index: 1 !important;
+  opacity: 0.62 !important;
+}
+
+/* Slightly tighten the glass panel so the blended lab scene breathes around and behind it */
+.hero-glass-panel {
+  z-index: 3 !important;
+  background: rgba(8, 13, 12, 0.56) !important;
+  backdrop-filter: blur(14px) saturate(1.15) !important;
+  -webkit-backdrop-filter: blur(14px) saturate(1.15) !important;
+}
+
+/* Subtle emerald accent glow on scroll cue */
+.scroll-cue i {
+  border-color: rgba(52, 211, 153, 0.5) !important;
+  color: var(--emerald-bright) !important;
+}
+.scroll-cue:after {
+  background: linear-gradient(90deg, var(--emerald-bright) var(--story-percent, 0%), var(--line) 0) !important;
+}
+
+@media (max-width: 760px) {
+  .hero-glass-panel {
+    padding: 20px 16px;
+    border-radius: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hero-network-canvas { opacity: 0.35; }
+  .typing-cursor, .live-dot { animation: none !important; }
+}
+
+
+/* Centered hero without background image */
+.hero-pin {
+  justify-content: center !important;
+  padding-top: clamp(96px, 12vh, 130px) !important;
+  padding-bottom: clamp(72px, 10vh, 100px) !important;
+}
+
+
+/* Balanced contact button padding after removing blue arrow circles */
+.contact-button {
+  padding: 11px 22px !important;
+  gap: 10px !important;
+}
+
 </style>
 </head>
 <body>
   <header class="header">
-    <nav class="mainnav" aria-label="Main navigation"><a href="#career">Career</a><a href="#stack">Stack</a><a href="#lab">AI Lab</a><a href="#contact">Contact</a></nav>
+    <nav class="mainnav" aria-label="Main navigation"><a href="#career">Career</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
     <div class="avatar-float" role="img" aria-label="Illustrated portrait of Azmi Nasrullah"><img src="assets/azmi-avatar.webp" alt="" width="256" height="256" fetchpriority="high"></div>
 
   </header>
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-pin">
-        <div class="hero-overline"><i class="live-dot"></i> IT Infrastructure · Operations · Security</div>
-        <h1 id="hero-title">Leading Secure, Highly Available Infrastructure</h1>
-        
-        <p class="hero-sub">IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p>
-        <div class="hero-stage"><img class="hero-illustration" src="assets/ai-lab-hero-v3.jpg?v=1" alt="Two stacked AI mini PCs beside an Ubuntu laptop with a local AI chat interface, set against subtle server rack silhouettes."></div>
+        <canvas id="hero-network-canvas" aria-hidden="true"></canvas>
+        <div class="hero-glass-panel">
+          <div class="hero-overline"><i class="live-dot"></i> IT Infrastructure · Operations · Security</div>
+          <h1 id="hero-title">Leading Secure, Highly Available Infrastructure</h1>
+          <div class="hero-typing-line" aria-live="polite"><span id="hero-typed-text">Resilient Enterprise Architecture.</span><span class="typing-cursor" aria-hidden="true"></span></div>
+          <p class="hero-sub">IT Infrastructure &amp; Operations leader with 11+ years of experience building and managing secure, resilient, and highly available enterprise environments across diverse platforms. Brings expertise in infrastructure modernization, virtualization and container platforms, and end-to-end lifecycle management for users and IT assets. Focuses on strengthening operational resilience through disciplined data retention, change, patch, endpoint security, and service management.</p>
+        </div>
         <div class="scroll-cue"><i>↓</i><span>Scroll to see what keeps it all moving</span></div>
       </div>
     </section>
@@ -527,14 +726,8 @@
         </div>
       </div>
     </section>
-    <section class="lab" id="lab">
-      <div class="wrap lab-inner">
-        <div class="reveal"><div class="index">05 / A work in progress</div><h2>Learning to bring AI closer to the work.</h2><p class="lab-copy">I’m exploring generative AI while developing skills in agentic AI and AI engineering through self-hosted lab projects. I’m also gaining exposure to the GPU and server infrastructure behind AI.</p><p class="lab-note">A privacy-conscious direction: learning how on-premises AI could support useful experiences for teams across departments.</p><div class="learning-track"><h3>Currently developing skills in</h3><ul><li>Microsoft AI Transformation Leader (AB-731) Professional Certificate</li><li>AI Governance &amp; ISO 42001 Readiness for GRC, Audit, &amp; Legal Specialization</li></ul></div></div>
-        <div class="lab-machine reveal delay" aria-label="Illustration of a local AI server"><div class="gpu-rack"><div class="gpu-title"><span>Self-hosted AI / lab 01</span><span>Local</span></div><div class="gpu-unit"><span class="fan">GPU</span><strong>Compute server</strong><span class="gpu-leds"><i></i><i></i><i></i></span></div><div class="gpu-unit"><span class="fan">LLM</span><strong>Local models</strong><span class="gpu-leds"><i></i><i></i></span></div><div class="gpu-unit"><span class="fan">API</span><strong>Team access</strong><span class="gpu-leds"><i></i><i></i><i></i></span></div></div></div>
-      </div>
-    </section>
     <section class="closing wrap" id="contact">
-      <div class="index">06 / Let’s connect</div><p>Open to conversations about infrastructure, operations, security and technology leadership.</p><div class="contact-links"><a class="contact-button" href="https://www.linkedin.com/in/azminasrullah/"><svg class="contact-brand-icon linkedin-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></svg>Connect on LinkedIn <span>↗</span></a><a class="contact-button" href="https://github.com/azminasrullah365" aria-label="View GitHub profile"><svg class="contact-brand-icon github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.235 1.84 1.235 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.119 3.176.769.84 1.233 1.91 1.233 3.221 0 4.61-2.804 5.625-5.475 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub Profile <span>↗</span></a></div>
+      <div class="index">05 / Let’s connect</div><p>Open to conversations about infrastructure, operations, security and technology leadership.</p><div class="contact-links"><a class="contact-button" href="https://www.linkedin.com/in/azminasrullah/"><svg class="contact-brand-icon linkedin-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></svg>Connect on LinkedIn</a><a class="contact-button" href="https://github.com/azminasrullah365" aria-label="View GitHub profile"><svg class="contact-brand-icon github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.235 1.84 1.235 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.119 3.176.769.84 1.233 1.91 1.233 3.221 0 4.61-2.804 5.625-5.475 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub Profile</a></div>
     </section>
   </main>
   <footer class="wrap"><span>© <span id="year"></span> Azmi Nasrullah</span><span>Infrastructure · Operations · Security</span><a href="#top">Back to top ↑</a></footer>
@@ -584,5 +777,165 @@
       else nodes.forEach(n=>n.classList.add("show"));
     })();
   </script>
+
+  <script>
+    // Zero-dependency 3D wireframe network sphere + typing cursor animation
+    (() => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // --- Typing Cursor Animation ---
+      const typedEl = document.getElementById('hero-typed-text');
+      if (typedEl && !reduceMotion) {
+        const phrases = [
+          'Resilient Enterprise Architecture.',
+          'Virtualization, Containers & Zero-Trust.',
+          'Self-Hosted AI & Homelab Engineering.',
+          'Disciplined Governance & Resilience.'
+        ];
+        let pIndex = 0, cIndex = phrases[0].length, isDeleting = true;
+        const tick = () => {
+          const current = phrases[pIndex];
+          if (isDeleting) {
+            cIndex--;
+            typedEl.textContent = current.slice(0, cIndex);
+            if (cIndex === 0) {
+              isDeleting = false;
+              pIndex = (pIndex + 1) % phrases.length;
+              setTimeout(tick, 380);
+              return;
+            }
+            setTimeout(tick, 32);
+          } else {
+            cIndex++;
+            typedEl.textContent = current.slice(0, cIndex);
+            if (cIndex === current.length) {
+              isDeleting = true;
+              setTimeout(tick, 2200);
+              return;
+            }
+            setTimeout(tick, 58);
+          }
+        };
+        setTimeout(tick, 1800);
+      }
+
+      // --- Lightweight 3D Wireframe Network Sphere (Canvas 2D projection) ---
+      const canvas = document.getElementById('hero-network-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      let width = 0, height = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      // Fibonacci sphere distribution for evenly spaced 3D nodes
+      const nodeCount = 72;
+      const baseNodes = [];
+      const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+      for (let i = 0; i < nodeCount; i++) {
+        const y = 1 - (i / (nodeCount - 1)) * 2;
+        const r = Math.sqrt(1 - y * y);
+        const theta = goldenAngle * i;
+        baseNodes.push({
+          x: Math.cos(theta) * r,
+          y: y,
+          z: Math.sin(theta) * r
+        });
+      }
+
+      // Precompute nearby edges for crisp wireframe mesh
+      const edges = [];
+      const maxDist = 0.56;
+      for (let i = 0; i < nodeCount; i++) {
+        for (let j = i + 1; j < nodeCount; j++) {
+          const dx = baseNodes[i].x - baseNodes[j].x;
+          const dy = baseNodes[i].y - baseNodes[j].y;
+          const dz = baseNodes[i].z - baseNodes[j].z;
+          const dist = Math.sqrt(dx * dx + dy * dy + dz * dz);
+          if (dist < maxDist) edges.push([i, j, dist]);
+        }
+      }
+
+      const resize = () => {
+        const rect = canvas.parentElement.getBoundingClientRect();
+        width = rect.width;
+        height = rect.height;
+        canvas.width = Math.max(1, Math.floor(width * dpr));
+        canvas.height = Math.max(1, Math.floor(height * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      };
+      resize();
+      window.addEventListener('resize', resize, { passive: true });
+
+      let angleY = 0, angleX = 0.28;
+      let targetMX = 0, targetMY = 0, mx = 0, my = 0;
+      if (!reduceMotion && window.matchMedia('(pointer: fine)').matches) {
+        canvas.parentElement.addEventListener('pointermove', (e) => {
+          const r = canvas.parentElement.getBoundingClientRect();
+          targetMX = ((e.clientX - r.left) / r.width - 0.5) * 0.45;
+          targetMY = ((e.clientY - r.top) / r.height - 0.5) * 0.35;
+        }, { passive: true });
+      }
+
+      const render = () => {
+        ctx.clearRect(0, 0, width, height);
+        mx += (targetMX - mx) * 0.05;
+        my += (targetMY - my) * 0.05;
+        const rotY = angleY + mx;
+        const rotX = angleX + my;
+        const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+        const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+
+        const radius = Math.min(width, height) * 0.44;
+        const cx = width * 0.5;
+        const cy = height * 0.48;
+        const perspective = 3.2;
+
+        const projected = baseNodes.map((n) => {
+          // Rotate Y
+          const x1 = n.x * cosY - n.z * sinY;
+          const z1 = n.z * cosY + n.x * sinY;
+          // Rotate X
+          const y2 = n.y * cosX - z1 * sinX;
+          const z2 = z1 * cosX + n.y * sinX;
+          const scale = perspective / (perspective + z2);
+          return {
+            sx: cx + x1 * radius * scale,
+            sy: cy + y2 * radius * scale,
+            z: z2,
+            alpha: Math.max(0.08, Math.min(0.95, (1 - z2) * 0.52))
+          };
+        });
+
+        // Draw wireframe edges
+        for (let e = 0; e < edges.length; e++) {
+          const [i, j] = edges[e];
+          const a = projected[i], b = projected[j];
+          const lineAlpha = Math.min(a.alpha, b.alpha) * 0.42;
+          ctx.beginPath();
+          ctx.moveTo(a.sx, a.sy);
+          ctx.lineTo(b.sx, b.sy);
+          ctx.strokeStyle = `rgba(52, 211, 153, ${lineAlpha.toFixed(3)})`;
+          ctx.lineWidth = 0.85;
+          ctx.stroke();
+        }
+
+        // Draw glowing nodes
+        for (let i = 0; i < projected.length; i++) {
+          const p = projected[i];
+          const size = Math.max(1.2, (1.5 - p.z * 0.7) * 1.65);
+          ctx.beginPath();
+          ctx.arc(p.sx, p.sy, size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(110, 231, 183, ${p.alpha.toFixed(3)})`;
+          ctx.fill();
+        }
+
+        if (!reduceMotion) {
+          angleY += 0.0022;
+          requestAnimationFrame(render);
+        }
+      };
+
+      render();
+    })();
+  </script>
+
 </body>
 </html>
