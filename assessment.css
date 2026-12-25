@@ -60,3 +60,7 @@ input,select,textarea{width:100%;border:1px solid #d8cdd2;border-radius:8px;back
 footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:.82rem}
 @media(max-width:640px){.shell{width:calc(100% - 30px)}.site-header{padding:14px 15px}.dashboard{grid-template-columns:1fr}.score-panel{border-right:0;border-bottom:1px solid var(--line)}.score-panel,.progress-panel{padding:18px}.item{grid-template-columns:1fr;padding:16px}.notes{grid-column:1}.group>summary{padding:14px}.site-label{font-size:.65rem}}
 @media print{.site-header,.filters,.actions,.guide{display:none}.shell{width:100%}.group,.item{break-inside:avoid}.group>summary{background:#fff}}
+.guide{padding:20px 24px;border:1px solid var(--line);border-radius:14px;background:var(--paper);margin:20px 0 32px}
+.guide h2{font-size:1.15rem;margin:0 0 10px;color:var(--ink)}
+.guide strong{color:var(--deep);font-weight:700}
+.guide strong.yes{color:#286243}.guide strong.partial{color:#865817}.guide strong.no{color:#a13140}.guide strong.na{color:#625b60}
