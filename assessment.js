@@ -68,7 +68,7 @@
       const list = filtered.filter(r => groupKey(r.ref) === g);
       if (!list.length) continue;
       const group = element("details","group");
-      group.open = Boolean(search || section || status) || g === groups[0];
+      group.open = Boolean(search || section || status);
       const heading = element("summary");
       heading.append(element("span","group-code",g),element("span","",titles[g]),element("span","group-count",list.length + " items"));
       group.append(heading);
