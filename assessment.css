@@ -64,3 +64,11 @@ footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);f
 .guide h2{font-size:1.15rem;margin:0 0 10px;color:var(--ink)}
 .guide strong{color:var(--deep);font-weight:700}
 .guide strong.yes{color:#286243}.guide strong.partial{color:#865817}.guide strong.no{color:#a13140}.guide strong.na{color:#625b60}
+
+/* accordion-content */
+@supports (interpolate-size:allow-keywords) and selector(details::details-content){
+  .group{interpolate-size:allow-keywords}
+  .group::details-content{height:0;opacity:0;overflow:clip;transition:height 280ms ease,opacity 220ms ease,content-visibility 280ms allow-discrete}
+  .group[open]::details-content{height:auto;opacity:1}
+}
+@media(prefers-reduced-motion:reduce){.group::details-content{transition:none}}
