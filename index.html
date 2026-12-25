@@ -681,11 +681,24 @@ p{text-align:left!important;text-align-last:left!important;hyphens:manual}
 @media(prefers-reduced-motion:reduce){.type-cursor{display:none;animation:none}}
 .tech-list .tech-mark{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;flex:0 0 24px;background:transparent;color:var(--muted);border:0;padding:0}.tech-mark svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .tech-mark.brand-mark img{display:block;width:20px;height:20px;object-fit:contain}
+.learning-section{padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
+.learning-heading{margin-bottom:22px}.learning-kicker{font:700 .7rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin:0 0 8px!important}
+.learning-heading h2{font-size:clamp(2rem,4vw,3.6rem);line-height:1.08;letter-spacing:-.055em;margin:0}
+
+
+.process-heading h2,.stack-intro h2,.learning-heading h2{font-size:clamp(1.65rem,3.1vw,2.65rem)}
+.learning-card{display:grid;gap:5px;max-width:680px;padding:20px 22px;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--ink);font-weight:700;text-decoration:none;transition:background .2s,border-color .2s,transform .2s}
+.learning-card small{font-weight:400;color:var(--muted)}
+.learning-card:hover{background:var(--pale);border-color:var(--accent);transform:translateY(-2px)}
+.learning-card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.learning-card{transition:none}.learning-card:hover{transform:none}}
 </style>
+  <link rel="stylesheet" href="page-transitions.css">
+  <script src="page-transitions.js" defer></script>
 </head>
 <body>
   <header class="header">
-    <nav class="mainnav" aria-label="Main navigation"><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
+    <nav class="mainnav" aria-label="Main navigation"><a href="#stack">Stack</a><a href="#learning-projects">Learning &amp; Projects</a><a href="#contact">Contact</a></nav>
 
   </header>
   <main id="top">
@@ -858,6 +871,12 @@ p{text-align:left!important;text-align-last:left!important;hyphens:manual}
           </article>
         </div>
       </div>
+    </section>
+    <section class="learning-section wrap" id="learning-projects" aria-labelledby="learning-title">
+      <div class="learning-heading"><h2 id="learning-title">Learning &amp; Projects</h2></div>
+      <nav aria-label="Learning and project resources">
+        <a class="learning-card" href="assessment.html"><span>ISO/IEC 42001 Assessment Checklist</span><small>Interactive AI management system self-assessment</small></a>
+      </nav>
     </section>
     <section class="closing wrap" id="contact">
       <div class="index">05 / Let’s connect</div><div class="contact-links"><a class="contact-button" href="https://www.linkedin.com/in/azminasrullah/"><svg class="contact-brand-icon linkedin-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM7.119 20.452H3.554V9h3.565v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0Z"/></svg>Connect on LinkedIn</a><a class="contact-button" href="https://github.com/azminasrullah365" aria-label="View GitHub profile"><svg class="contact-brand-icon github-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.387.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.756-1.333-1.756-1.09-.745.083-.729.083-.729 1.205.084 1.84 1.235 1.84 1.235 1.07 1.834 2.807 1.304 3.492.997.108-.776.42-1.305.763-1.605-2.665-.303-5.466-1.333-5.466-5.931 0-1.311.469-2.381 1.235-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.119 3.176.769.84 1.233 1.91 1.233 3.221 0 4.61-2.804 5.625-5.475 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12Z"/></svg>GitHub Profile</a></div>
