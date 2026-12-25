@@ -68,7 +68,13 @@
       const list = filtered.filter(r => groupKey(r.ref) === g);
       if (!list.length) continue;
       const group = element("details","group");
-      group.open = Boolean(search || section || status);
+      group.open = Boolean(search || section || status) && g === groupKey(filtered[0].ref);
+      group.addEventListener("toggle", () => {
+        if (!group.open) return;
+        for (const other of host.querySelectorAll("details.group[open]")) {
+          if (other !== group) other.open = false;
+        }
+      });
       const heading = element("summary");
       heading.append(element("span","group-code",g),element("span","",titles[g]),element("span","group-count",list.length + " items"));
       group.append(heading);
