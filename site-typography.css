@@ -1,0 +1,17 @@
+:root{--sans:"Lato",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;--display:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif}
+body{font-family:var(--sans)}
+h1,h2,h3,h4{font-family:var(--display);font-weight:500;letter-spacing:-.025em;font-optical-sizing:auto}
+h3,h4{font-weight:600}
+.hero h1,.ph-head,.profile-summary h2,.process-heading h2,.stack-intro h2,.learning-heading h2,.closing h2{font-family:var(--display);font-weight:500;letter-spacing:-.025em}
+button,input,select,textarea{font-family:inherit}
+
+/* Original typography for the portrait greeting and rotating role */
+.ph-head{font-family:"Inter",ui-sans-serif,system-ui,sans-serif;font-weight:560;letter-spacing:-.025em}
+.ph-head .ph-rot{font-family:inherit;font-weight:650}
+
+/* Original font for process descriptions */
+.process-section .process-detail p,.process-section .process-step-summary{font-family:"Inter",ui-sans-serif,system-ui,sans-serif}
+
+/* Sora summary */
+.profile-summary p{font-family:"Sora",ui-sans-serif,system-ui,sans-serif;font-weight:500}
+.profile-summary strong{font-weight:650}
