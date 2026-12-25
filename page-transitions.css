@@ -1,0 +1,19 @@
+
+@view-transition { navigation: auto; }
+::view-transition-old(root){animation:page-out 180ms ease-in both}
+::view-transition-new(root){animation:page-in 260ms ease-out both}
+@keyframes page-out{to{opacity:0;transform:translateY(-5px)}}
+@keyframes page-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+html.page-leaving body{opacity:0;transform:translateY(-5px);transition:opacity 180ms ease-in,transform 180ms ease-in}
+html.page-entering body{animation:page-in 260ms ease-out both}
+@media(prefers-reduced-motion:reduce){
+  @view-transition{navigation:none}
+  ::view-transition-old(root),::view-transition-new(root),html.page-entering body{animation:none}
+  html.page-leaving body{transition:none;opacity:1;transform:none}
+}
+@keyframes assessment-arrive{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+  .intro .eyebrow,.intro h1,.intro .lede,.dashboard{animation:assessment-arrive 420ms ease-out both}
+  .intro h1{animation-delay:60ms}.intro .lede{animation-delay:110ms}.dashboard{animation-delay:160ms}
+}
+@media(prefers-reduced-motion:reduce){.intro .eyebrow,.intro h1,.intro .lede,.dashboard{animation:none}}

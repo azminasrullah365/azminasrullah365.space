@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>ISO/IEC 42001 Assessment Checklist</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assessment.css">
+  <script src="assessment-data.js" defer></script>
+  <script src="assessment.js" defer></script>
+  <link rel="stylesheet" href="page-transitions.css">
+  <script src="page-transitions.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="back" href="index.html">← Portfolio</a>
+    <span class="site-label">AI Governance</span>
+  </header>
+  <main class="shell">
+    <div class="intro">
+      <p class="eyebrow">AIMS · Self-assessment</p>
+      <h1>ISO/IEC 42001 <span>Assessment Checklist</span></h1>
+      <p class="lede">Review clauses 4–10 and Annex A, record evidence, and track your assessment readiness.</p>
+    </div>
+    <section class="dashboard" aria-label="Assessment overview">
+      <div class="score-panel">
+        <span class="eyebrow">Readiness score</span>
+        <strong id="score">—</strong>
+        <span id="band">No ratings yet</span>
+      </div>
+      <div class="progress-panel">
+      <div class="progress-heading"><strong>Assessment progress</strong><span id="progressText">0 reviewed</span></div>
+        <progress id="progress" value="0" aria-label="Assessment progress">0</progress>
+        <div class="totals" id="totals"></div>
+      </div>
+    </section>
+    <details class="guide">
+      <summary>Scoring guide</summary>
+      <p>Yes = 2 points, Partial = 1, No = 0. N/A is excluded and requires a justification. The score uses all items except N/A; unanswered items contribute no points. A percentage alone does not establish certification readiness.</p>
+      <p>Suggested bands are Initial below 50%, Developing 50–74%, Established 75–89%, and High score at 90% or above. These bands are an assessment aid, not ISO certification criteria.</p>
+      <p>Clauses 4–10 apply to the management system. Consider every Annex A control during risk treatment and document applicability decisions in the Statement of Applicability. Additional controls may be needed.</p>
+    </details>
+    <section class="workspace" aria-labelledby="listTitle">
+      <div class="list-header">
+        <div><p class="eyebrow">Checklist</p><h2 id="listTitle">Assessment items</h2></div>
+        <div class="actions">
+          <button id="export" type="button">Export CSV</button>
+          <button id="reset" type="button" class="secondary">Reset assessment</button>
+        </div>
+      </div>
+      <div class="filters">
+        <label>Search <input id="search" type="search" placeholder="Reference or keyword"></label>
+        <label>Section <select id="section"><option value="">All sections</option></select></label>
+        <label>Status <select id="status">
+          <option value="">All statuses</option><option value="unrated">Unrated</option>
+          <option value="yes">Yes</option><option value="partial">Partial</option>
+          <option value="no">No</option><option value="na">N/A</option>
+        </select></label>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div id="items"></div>
+    </section>
+    <footer>Independent self-assessment aid. Refer to the <a href="https://www.iso.org/standard/42001">published ISO/IEC 42001 standard</a> for authoritative requirements. Ratings and notes are saved in this browser only. <span id="storageNotice" role="status"></span></footer>
+  </main>
+</body>
+</html>
