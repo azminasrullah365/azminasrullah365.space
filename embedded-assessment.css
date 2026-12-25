@@ -2,26 +2,28 @@
 .guide-assessment .dashboard{display:grid;grid-template-columns:minmax(150px,.7fr) minmax(0,2fr);border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper);margin:16px 0}
 .guide-assessment .score-panel,.guide-assessment .progress-panel{padding:18px}
 .guide-assessment .score-panel{display:flex;flex-direction:column;background:var(--pale);border-right:1px solid var(--line)}
-.guide-assessment .score-panel strong{font-size:2.4rem;color:var(--deep);line-height:1.2}
+.guide-assessment .score-panel strong{font-size:1.75rem;color:var(--deep);line-height:1.2}
 .guide-assessment .progress-heading,.guide-assessment .list-header,.guide-assessment .actions,.guide-assessment .totals{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;align-items:center}
 .guide-assessment progress{width:100%;accent-color:var(--accent);margin:12px 0}
-.guide-assessment .total{background:var(--pale);padding:4px 10px;border-radius:20px;font-size:.8rem}
+.guide-assessment .total{background:var(--pale);padding:4px 10px;border-radius:20px;font-size:.8125rem}
 .guide-assessment .guide{padding:16px;background:var(--pale);border-radius:10px;margin:16px 0}
-.guide-assessment .guide h2,.guide-assessment .workspace h2{font-size:1.15rem;background:none;border:0;padding:0;margin:0 0 8px}
+.guide-assessment .guide h2,.guide-assessment .workspace h2{font-size:1.0625rem;background:none;border:0;padding:0;margin:0 0 8px}
 .guide-assessment .filters{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}
-.guide-assessment .filters label,.guide-assessment .rating label{display:grid;gap:4px;font-size:.85rem;font-weight:650;flex:1 1 140px}
+.guide-assessment .filters label,.guide-assessment .rating label{display:grid;gap:4px;font-size:.875rem;font-weight:650;flex:1 1 140px}
 .guide-assessment input,.guide-assessment select,.guide-assessment textarea,.guide-assessment button{font:inherit;border:1px solid var(--line);border-radius:8px;padding:8px 10px;max-width:100%}
 .guide-assessment input,.guide-assessment select,.guide-assessment textarea{background:var(--paper);color:var(--ink);width:100%}
 .guide-assessment button{background:var(--deep);color:white;cursor:pointer}.guide-assessment button.secondary{background:var(--paper);color:var(--deep)}
-.guide-assessment .result-count,.guide-assessment .evidence,.guide-assessment .group-count{color:var(--muted);font-size:.85rem}
+.guide-assessment .result-count,.guide-assessment .evidence,.guide-assessment .group-count{color:var(--muted);font-size:.875rem}
 .guide-assessment .group{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:10px 0;background:var(--paper)}
 .guide-assessment .group>summary{display:flex;align-items:center;gap:10px;cursor:pointer;padding:14px;background:var(--pale);font-weight:700;list-style:none}
 .guide-assessment .group>summary:after{content:"+";margin-left:auto;color:var(--accent)}.guide-assessment .group[open]>summary:after{content:"−"}
-.guide-assessment .group-code,.guide-assessment .ref{font-size:.8rem;font-weight:700;color:var(--accent)}
+.guide-assessment .group-code,.guide-assessment .ref{font-size:.8125rem;font-weight:700;color:var(--accent)}
 .guide-assessment .item{border-top:1px solid var(--line);padding:16px;display:grid;grid-template-columns:minmax(0,1fr) minmax(110px,160px);gap:10px 16px}
-.guide-assessment .question{font-weight:650;margin:4px 0}.guide-assessment .notes{grid-column:1/-1;font-size:.85rem}.guide-assessment .notes summary{color:var(--accent);cursor:pointer}.guide-assessment textarea{margin-top:8px;min-height:70px}
-.guide-assessment .warning{color:#a13140;font-size:.8rem}
+.guide-assessment .question{font-weight:650;margin:4px 0}.guide-assessment .notes{grid-column:1/-1;font-size:.875rem}.guide-assessment .notes summary{color:var(--accent);cursor:pointer}.guide-assessment textarea{margin-top:8px;min-height:70px}
+.guide-assessment .warning{color:#a13140;font-size:.8125rem}
 .guide-assessment .item[data-rating="yes"]{border-left:4px solid #3d7956}.guide-assessment .item[data-rating="partial"]{border-left:4px solid #a26a26}.guide-assessment .item[data-rating="no"]{border-left:4px solid #a33c46}
 @supports (interpolate-size:allow-keywords) and selector(details::details-content){.guide-assessment .group{interpolate-size:allow-keywords}.guide-assessment .group::details-content{height:0;opacity:0;overflow:clip;transition:height 280ms ease,opacity 220ms ease,content-visibility 280ms allow-discrete}.guide-assessment .group[open]::details-content{height:auto;opacity:1}}
 @media(max-width:640px){.guide-assessment .dashboard,.guide-assessment .item{grid-template-columns:1fr}.guide-assessment .score-panel{border-right:0;border-bottom:1px solid var(--line)}}
 @media(prefers-reduced-motion:reduce){.guide-assessment .group::details-content{transition:none}}
+
+.guide-assessment input,.guide-assessment select,.guide-assessment textarea,.guide-assessment button{font-size:.9375rem;line-height:1.5}
