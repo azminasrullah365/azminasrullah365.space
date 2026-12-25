@@ -1,0 +1,15 @@
+.study-title-sub{display:block;font-size:.72em;font-weight:500;letter-spacing:-.025em;margin-top:.2em}
+.hero .eyebrow{color:#f1dce5;margin:0 0 8px}
+.guide-assessment .score-panel strong{font-size:1.15rem;margin-top:5px}
+.guide-assessment .list-header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.guide-assessment .list-header h3{margin:0}
+.guide-assessment .filters label{display:grid;gap:4px;width:min(100%,360px);font-weight:650;font-size:.9rem}
+.guide-assessment .item>label{display:grid;align-content:start;gap:4px;font-size:.875rem;font-weight:650}
+.guide-assessment .notes summary{width:fit-content}
+.guide-assessment .guide p{margin:0}
+.guide-assessment .group>summary{flex-wrap:wrap}
+.guide-assessment .group-count{margin-left:auto}
+.guide-assessment .group>summary:after{margin-left:0}
+.guide-assessment .question{line-height:1.4}
+.guide-assessment .evidence{margin:4px 0}
+@media(max-width:640px){.guide-assessment .group-count{margin-left:0}.guide-assessment .list-header{align-items:flex-start;flex-direction:column}}
